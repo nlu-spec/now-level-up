@@ -1,1327 +1,2108 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
-
-<head>
-    <meta charset="UTF-8"/>
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1, shrink-to-fit=no, maximum-scale=1, user-scalable=0"/>
-    <meta http-equiv="X-UA-Compatible" content="ie=edge"/>
-    <meta http-equiv="Referrer-Policy" content="no-referrer"/>
+<!doctype html>
+<html lang="en" class="no-js" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Now Level Up - Best UI UX Design Agency</title>
-    <link rel="stylesheet" href="css/leo9font.css"/>
-    <link rel="stylesheet" href="css/main.css"/>
-    <link rel="icon" type="image/svg+xml" href="now-level-up.svg"/>
-    <style>
-        .home-banner.home-banner-revamp {
-            min-height: calc(100vh - var(--headerHeight));
-            min-height: calc(100svh - var(--headerHeight));
-            height: calc(100vh - var(--headerHeight)) !important;
-            height: calc(100svh - var(--headerHeight)) !important;
-            margin-top: var(--headerHeight);
-            display: grid !important;
-            place-items: center;
-            position: relative;
-            overflow: hidden;
-            background: var(--myClrLight);
-            --hero-switch-track: #ffffff;
-            --hero-switch-core: #ededed;
-            --hero-switch-halo: #ffffff;
+    <meta
+      name="description"
+      content="Now Level Up is a creative digital agency that blends strategy, design and technology to deliver intelligent brand solutions — UI UX design, web &amp; app development, branding and digital marketing."
+    />
+
+    <link rel="canonical" href="https://nowlevelup.in/" />
+    <meta name="theme-color" content="#09090b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Now Level Up" />
+    <meta
+      property="og:title"
+      content="Now Level Up - Best UI UX Design Agency"
+    />
+    <meta
+      property="og:description"
+      content="Now Level Up is a creative digital agency that blends strategy, design and technology to deliver intelligent brand solutions — UI UX design, web &amp; app development, branding and digital marketing."
+    />
+    <meta property="og:url" content="https://nowlevelup.in/" />
+    <meta
+      property="og:image"
+      content="https://nowlevelup.in/android-chrome-192x192.png"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta
+      name="twitter:title"
+      content="Now Level Up - Best UI UX Design Agency"
+    />
+    <meta
+      name="twitter:description"
+      content="Now Level Up is a creative digital agency that blends strategy, design and technology to deliver intelligent brand solutions — UI UX design, web &amp; app development, branding and digital marketing."
+    />
+    <link rel="icon" type="image/svg+xml" href="/now-level-up.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/fevicon-logo.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/fevicon-logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ff4433" />
+    <link rel="shortcut icon" href="/fevicon-logo" />
+    <link
+      rel="preload"
+      href="/fonts/satoshi/Satoshi-Black.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/inter/inter-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script>
+      (function (d) {
+        var c = d.documentElement;
+        c.className = c.className.replace("no-js", "js");
+        try {
+          if (matchMedia("(prefers-reduced-motion: reduce)").matches)
+            c.classList.add("rm");
+          if (sessionStorage.getItem("nlu-seen")) c.classList.add("seen");
+        } catch (e) {}
+        setTimeout(function () {
+          if (!window.__nlu) c.classList.add("js-failed");
+        }, 6000);
+      })(document);
+    </script>
+    <link rel="stylesheet" href="/assets/css/nlu.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "Now Level Up",
+        "url": "https://nowlevelup.in",
+        "logo": "https://nowlevelup.in/android-chrome-192x192.png",
+        "email": "nowlevelup00@gmail.com",
+        "telephone": "+91 97016 02493",
+        "founder": { "@type": "Person", "name": "Sai Chaitanya" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "A-201, Legend Residency, Somajiguda",
+          "addressLocality": "Hyderabad",
+          "addressRegion": "Telangana",
+          "postalCode": "500082",
+          "addressCountry": "IN"
         }
-
-        .home-banner.home-banner-revamp::before {
-            content: none;
-        }
-
-        .home-banner-revamp .lionAnimTriggerStart {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 1px;
-            height: 1px;
-            opacity: 0;
-            pointer-events: none;
-        }
-
-        .home-banner-revamp .custom-logo-canvas,
-        .home-banner-revamp #particles-js {
-            display: none !important;
-        }
-
-        .home-banner-revamp .hero-shell {
-            width: min(1100px, 100%);
-            margin: 0 auto;
-            padding: clamp(18px, 4vw, 40px) clamp(24px, 5vw, 72px);
-            min-height: calc(100vh - var(--headerHeight));
-            min-height: calc(100svh - var(--headerHeight));
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            position: relative;
-            z-index: 2;
-        }
-
-        .home-banner-revamp .hero-eyebrow {
-            margin: 0;
-            color: var(--myClrDark);
-            opacity: 0.75;
-            font-family: "Afacad", sans-serif;
-            font-size: clamp(13px, 1.3vw, 16px);
-            letter-spacing: 0.12em;
-            text-transform: uppercase;
-        }
-
-        .home-banner-revamp .hero-heading {
-            margin: 12px 0 4px;
-            color: var(--myClrDark);
-            font-size: clamp(34px, 5vw, 56px);
-            line-height: 1;
-            font-weight: 600;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            gap: 14px;
-        }
-
-        .home-banner-revamp h1.hero-heading {
-            position: relative;
-            z-index: 2;
-            opacity: 1;
-        }
-
-        .home-banner-revamp .hero-heading-text {
-            position: relative;
-            display: inline-block;
-            padding-bottom: 4px;
-            text-transform: none;
-        }
-
-        .home-banner-revamp .hero-heading-text::after {
-            content: none;
-        }
-
-        .home-banner-revamp .hero-heading-arrow {
-            width: clamp(30px, 2.8vw, 40px);
-            height: clamp(30px, 2.8vw, 40px);
-            border-radius: 50%;
-            background: #fb5457;
-            color: #ffffff;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            font-size: clamp(18px, 1.4vw, 22px);
-            line-height: 1;
-            font-weight: 700;
-            transform: translateY(2px);
-        }
-
-        .home-banner-revamp .hero-growth {
-            margin: 0;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: clamp(8px, 1.6vw, 18px);
-            font-size: clamp(56px, 14vw, 156px);
-            line-height: 0.88;
-            color: var(--myClrDark);
-            font-weight: 600;
-            letter-spacing: -0.03em;
-        }
-
-        .home-banner-revamp .hero-switch {
-            --hero-switch-w: 215px;
-            --hero-switch-h: 94px;
-            --hero-switch-border: 17.7346px;
-            --hero-knob-shell-size: 79.284px;
-            --hero-knob-core-size: 66.7654px;
-            --hero-switch-travel: calc(var(--hero-switch-w) - (var(--hero-switch-border) * 2) - var(--hero-knob-shell-size) + 2px);
-            width: var(--hero-switch-w);
-            height: var(--hero-switch-h);
-            border-radius: calc(var(--hero-switch-h) / 2);
-            border: var(--hero-switch-border) solid transparent;
-            background: linear-gradient(var(--hero-switch-track), var(--hero-switch-track)) padding-box,
-            linear-gradient(90deg, #ffdfe0 0%, #fb5457 100%) border-box;
-            display: inline-flex;
-            align-items: center;
-            justify-content: flex-start;
-            padding: 0;
-            transform: translateY(20px);
-            box-sizing: border-box;
-            appearance: none;
-            -webkit-appearance: none;
-            cursor: pointer;
-            transition: background-color 0.25s ease, border-color 0.25s ease;
-            user-select: none;
-            -webkit-user-select: none;
-            outline: none;
-            touch-action: manipulation;
-        }
-
-        .home-banner-revamp .hero-switch:focus-visible {
-            outline: 2px solid #2f78ff;
-            outline-offset: 4px;
-        }
-
-        .home-banner-revamp .hero-switch-knob {
-            width: var(--hero-knob-shell-size);
-            height: var(--hero-knob-shell-size);
-            flex: 0 0 auto;
-            border-radius: 50%;
-            background: var(--hero-switch-halo);
-            box-shadow: 0 4.17284px 4.17284px rgba(0, 0, 0, 0.25);
-            position: relative;
-            display: inline-flex;
-            align-items: center;
-            justify-content: center;
-            transition: transform 0.28s cubic-bezier(0.4, 0, 0.2, 1), background-color 0.25s ease;
-            transform: translateX(0);
-            will-change: transform;
-        }
-
-        .home-banner-revamp .hero-switch-knob-inner {
-            width: var(--hero-knob-core-size);
-            height: var(--hero-knob-core-size);
-            border-radius: 50%;
-            background: var(--hero-switch-core);
-            box-shadow: 0 4.17284px 4.17284px rgba(0, 0, 0, 0.25);
-        }
-
-        .home-banner-revamp .hero-switch[aria-checked='true'] .hero-switch-knob,
-        .home-banner-revamp .hero-switch.is-on .hero-switch-knob {
-            transform: translateX(var(--hero-switch-travel));
-        }
-
-        .home-banner-revamp .hero-business {
-            margin: 4px 0 18px;
-            color: var(--myClrDark);
-            font-size: clamp(24px, 4.5vw, 50px);
-            line-height: 1;
-            font-weight: 600;
-            display: inline-flex;
-            align-items: center;
-            gap: clamp(8px, 1vw, 14px);
-        }
-
-        .home-banner-revamp .hero-business span {
-            text-transform: lowercase;
-        }
-
-        .home-banner-revamp .hero-business-logo {
-            position: relative;
-            width: clamp(24px, 3.6vw, 42px);
-            height: clamp(24px, 3.6vw, 42px);
-            display: inline-block;
-            flex: 0 0 auto;
-            transform: translateY(8px);
-        }
-
-        .home-banner-revamp .hero-business-logo-inner {
-            position: relative;
-            display: block;
-            width: 100%;
-            height: 100%;
-            animation: none !important;
-        }
-
-        .home-banner-revamp .hero-business-logo .hero-logo-ellipse {
-            position: absolute;
-            left: 0;
-            top: 0;
-            width: 67%;
-            height: auto;
-        }
-
-        .home-banner-revamp .hero-business-logo .hero-logo-pointer {
-            position: absolute;
-            right: 0;
-            bottom: 0;
-            width: 100%;
-            height: auto;
-            transform-origin: 60% 75%;
-            animation: heroPointerShrinkPulse 1.8s ease-in-out infinite;
-        }
-
-        @keyframes heroPointerShrinkPulse {
-            0% {
-                transform: scale(1);
-            }
-
-            50% {
-                transform: scale(0.5);
-            }
-
-            100% {
-                transform: scale(1);
-            }
-        }
-
-        .home-banner-revamp .hero-copy {
-            margin: 4px auto 20px;
-            max-width: 760px;
-            color: var(--myClrDark);
-            opacity: 0.8;
-            font-family: "Afacad", sans-serif;
-            font-size: clamp(11px, 1.05vw, 14px);
-            line-height: 1.35;
-        }
-
-        .home-banner-revamp .hero-cta {
-            display: inline-block;
-            min-width: 170px;
-            margin-bottom: 0;
-            margin-top: 14px;
-            padding: 10px 22px;
-            border-radius: 999px;
-            border: 0;
-            background: #fb5457;
-            color: #ffffff;
-            font-family: "Afacad", sans-serif;
-            font-size: clamp(16px, 2vw, 27px);
-            font-weight: 600;
-            line-height: 1;
-            text-decoration: none;
-            transition: background-color 0.2s ease;
-            cursor: pointer;
-        }
-
-        .home-banner-revamp .hero-cta:hover {
-            background: #000000 !important;
-            transform: none !important;
-            box-shadow: none !important;
-        }
-
-        html[data-theme='dark'] .home-banner.home-banner-revamp {
-            --hero-switch-track: #1b1b1b;
-            --hero-switch-core: #8b8b8b;
-            --hero-switch-halo: #2a2a2a;
-        }
-
-        html[data-theme='dark'] .home-banner.home-banner-revamp::before {
-            opacity: 0.32;
-        }
-
-        html[data-theme='dark'] .home-banner-revamp .hero-business-logo img {
-            filter: invert(1);
-        }
-
-        @media (max-width: 680px) {
-            .home-banner-revamp .hero-growth {
-                flex-wrap: wrap;
-                gap: 6px 10px;
-            }
-
-            .home-banner-revamp .hero-shell {
-                min-height: calc(100vh - var(--headerHeight));
-                min-height: calc(100svh - var(--headerHeight));
-                padding-top: clamp(24px, 8vh, 56px);
-                padding-bottom: clamp(24px, 8vh, 56px);
-            }
-
-            .home-banner-revamp .hero-heading {
-                gap: 10px;
-            }
-
-            .home-banner-revamp .hero-heading-text::after {
-                height: 2px;
-                bottom: 1px;
-            }
-
-            .home-banner-revamp .hero-switch {
-                --hero-switch-w: 150px;
-                --hero-switch-h: 65px;
-                --hero-switch-border: 12.3px;
-                --hero-knob-shell-size: 55px;
-                --hero-knob-core-size: 46.4px;
-                transform: translateY(12px);
-            }
-
-            .home-banner-revamp .hero-copy br {
-                display: none;
-            }
-
-            .home-banner-revamp .hero-business {
-                margin-top: 14px;
-            }
-        }
-    </style>
-</head>
-
-<body class="homePage" style="opacity: 1">
-<!-- Header Starts -->
-<div class="homeHdr">
-    <div class="deskHeader"></div>
-</div>
-<!-- Header Ends -->
-<div class="contactBtn"></div>
-
-<!-- Mouse Scroll Starts -->
-<div class="scroll_Down_box">
-    <span>Scroll</span>
-    <div class="scroll_Down">
-        <img src="https://leo9studio.com/img/down-arrow-1.png" data-light="./img/down-arrow-1.png"
-             data-dark="./img/down-arrow-1-dark.png" loading="lazy" class="themeImg" alt="Scroll Down"/>
+      }
+    </script>
+  </head>
+  <body data-page="home">
+    <div class="pre" role="status" aria-label="Loading">
+      <div class="pre__in">
+        <img
+          class="pre__mark"
+          src="/assets/img/nlu-mark-192.webp"
+          width="84"
+          height="84"
+          alt=""
+        />
+        <div class="pre__word" aria-hidden="true">
+          <span>Now</span> <span>Level</span> <span>Up</span>
+        </div>
+        <div class="pre__bar"><i></i></div>
+      </div>
+      <div class="pre__n" aria-hidden="true">00</div>
     </div>
-</div>
-<!-- Mouse Scroll Ends -->
-
-<!-- Main Container Starts -->
-<div class="mainContainer">
-    <!-- Banner Starts -->
-    <div class="home-banner home-banner-revamp">
-        <div class="lionAnimTriggerStart"></div>
-        <div class="hero-shell">
-            <p class="hero-eyebrow">CONSULTING, PROGRAMMING, &amp; DESIGN</p>
-            <h1 class="hero-heading">
-                <span class="hero-heading-text">We Support</span>
-                <span class="hero-heading-arrow" aria-hidden="true">&#8599;</span>
-            </h1>
-            <div class="hero-growth" aria-label="growth">
-                <span>gr</span>
-                <button class="hero-switch hero-switch-toggle" type="button" role="switch" aria-label="Growth toggle" aria-checked="false">
-                    <span class="hero-switch-knob"><span class="hero-switch-knob-inner"></span></span>
-                </button>
-                <span>wth</span>
-            </div>
-            <p class="hero-business">
-                <span class="hero-business-logo" aria-hidden="true">
-                    <span class="hero-business-logo-inner">
-                        <img src="./img/hero-ellipse-193.svg" class="hero-logo-ellipse" alt=""/>
-                        <img src="./img/hero-component-5.svg" class="hero-logo-pointer" alt=""/>
-                    </span>
-                </span>
-                of your business
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hdr" role="banner">
+      <div class="wrap hdr__in" style="max-width: none">
+        <a class="logo" href="/" aria-label="Now Level Up — home"
+          ><img
+            src="/assets/img/nlu-mark-96.webp"
+            width="40"
+            height="40"
+            alt=""
+          /><span>Now Level Up</span></a
+        >
+        <nav aria-label="Primary">
+          <ul class="nav">
+            <li><a href="/our-work/">Work</a></li>
+            <li>
+              <button
+                class="nav__t"
+                type="button"
+                data-mega
+                aria-expanded="false"
+                aria-controls="mega"
+              >
+                Services
+                <svg viewBox="0 0 10 10" aria-hidden="true">
+                  <path
+                    d="M1 3l4 4 4-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                </svg>
+              </button>
+            </li>
+            <li><a href="/clients.html">Clients</a></li>
+            <li><a href="/about-us.html">About</a></li>
+            <li><a href="/contact-us.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div style="display: flex; align-items: center; gap: 12px">
+          <button type="button" class="btn hdr__cta" data-quote data-magnetic>
+            <span>Get a Quote</span
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="square"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7M8 7h9v9" />
+            </svg>
+          </button>
+          <button
+            class="burger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mnav"
+          >
+            <i></i><i></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mega" id="mega" role="region" aria-label="Services">
+      <div class="mega__in">
+        <div class="mega__col">
+          <h3><a href="/design/">Design.</a></h3>
+          <p>Handcraft the user experience.</p>
+          <ul>
+            <li><a href="/design/ui-design-services.html">UI Design</a></li>
+            <li>
+              <a href="/design/ui-development-services.html">UI Development</a>
+            </li>
+            <li><a href="/design/ui-guideline.html">UI Guidelines</a></li>
+            <li>
+              <a href="/design/website-design-system.html">Design System</a>
+            </li>
+            <li><a href="/design/ux-design-services.html">UX Design</a></li>
+            <li><a href="/design/ux-research.html">User Research</a></li>
+            <li><a href="/design/ux-consultancy.html">UX Consultancy</a></li>
+            <li><a href="/design/ux-writing.html">UX Writing</a></li>
+            <li><a href="/design/ux-animation-services.html">Animations</a></li>
+            <li><a href="/design/iconography-services.html">Iconography</a></li>
+            <li>
+              <a href="/design/illustrations-services.html">Illustrations</a>
+            </li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <h3><a href="/marketing/">Marketing.</a></h3>
+          <p>Creative strategies for brands.</p>
+          <ul>
+            <li><a href="/marketing/seo-services.html">SEO</a></li>
+            <li>
+              <a href="/marketing/email-marketing.html">Email Marketing</a>
+            </li>
+            <li>
+              <a href="/marketing/digital-branding-services.html"
+                >Digital Branding</a
+              >
+            </li>
+            <li><a href="/marketing/ppc-campaign.html">PPC Campaign</a></li>
+            <li>
+              <a href="/marketing/answer-engine-optimisation.html">AEO</a>
+            </li>
+            <li>
+              <a href="/marketing/graphic-designing.html">Graphic Design</a>
+            </li>
+            <li>
+              <a href="/marketing/content-marketing.html">Content Marketing</a>
+            </li>
+            <li>
+              <a href="/marketing/ai-content-services.html"
+                >AI Content Creation</a
+              >
+            </li>
+            <li>
+              <a href="/marketing/social-media-marketing-services.html"
+                >Social Media Marketing</a
+              >
+            </li>
+            <li>
+              <a href="/marketing/app-store-optimization.html"
+                >App Store Optimization</a
+              >
+            </li>
+            <li>
+              <a href="/marketing/content-writing-services.html"
+                >Content Writing</a
+              >
+            </li>
+            <li>
+              <a href="/marketing/video-marketing-services.html"
+                >Video Marketing</a
+              >
+            </li>
+            <li><a href="/marketing/branding-services.html">Branding</a></li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <h3><a href="/ecommerce/">E-commerce.</a></h3>
+          <p>Launch &amp; grow on marketplaces.</p>
+          <ul>
+            <li><a href="/ecommerce/">Marketplace Services</a></li>
+            <li><a href="/ecommerce/">eCommerce Website Creation</a></li>
+            <li><a href="/ecommerce/">Portfolio Management</a></li>
+            <li><a href="/ecommerce/">Marketing &amp; Promotions</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div
+      class="mnav"
+      id="mnav"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Menu"
+    >
+      <ul class="mnav__list">
+        <li class="ml">
+          <span class="mi"><a href="/our-work/">Work</a></span>
+        </li>
+        <li class="ml">
+          <span class="mi"
+            ><button type="button" data-sub aria-expanded="false">
+              Services
+            </button>
+            <div class="mnav__sub">
+              <div>
+                <h4><a href="/design/">Design</a></h4>
+                <a href="/design/ui-design-services.html">UI Design</a
+                ><a href="/design/ui-development-services.html"
+                  >UI Development</a
+                ><a href="/design/ui-guideline.html">UI Guidelines</a
+                ><a href="/design/website-design-system.html">Design System</a
+                ><a href="/design/ux-design-services.html">UX Design</a
+                ><a href="/design/ux-research.html">User Research</a
+                ><a href="/design/ux-consultancy.html">UX Consultancy</a
+                ><a href="/design/ux-writing.html">UX Writing</a
+                ><a href="/design/ux-animation-services.html">Animations</a
+                ><a href="/design/iconography-services.html">Iconography</a
+                ><a href="/design/illustrations-services.html">Illustrations</a>
+                <h4><a href="/marketing/">Marketing</a></h4>
+                <a href="/marketing/seo-services.html">SEO</a
+                ><a href="/marketing/email-marketing.html">Email Marketing</a
+                ><a href="/marketing/digital-branding-services.html"
+                  >Digital Branding</a
+                ><a href="/marketing/ppc-campaign.html">PPC Campaign</a
+                ><a href="/marketing/answer-engine-optimisation.html">AEO</a
+                ><a href="/marketing/graphic-designing.html">Graphic Design</a
+                ><a href="/marketing/content-marketing.html"
+                  >Content Marketing</a
+                ><a href="/marketing/ai-content-services.html"
+                  >AI Content Creation</a
+                ><a href="/marketing/social-media-marketing-services.html"
+                  >Social Media Marketing</a
+                ><a href="/marketing/app-store-optimization.html"
+                  >App Store Optimization</a
+                ><a href="/marketing/content-writing-services.html"
+                  >Content Writing</a
+                ><a href="/marketing/video-marketing-services.html"
+                  >Video Marketing</a
+                ><a href="/marketing/branding-services.html">Branding</a>
+                <h4><a href="/ecommerce/">E-commerce</a></h4>
+                <a href="/ecommerce/">Marketplace &amp; growth</a>
+              </div>
+            </div></span
+          >
+        </li>
+        <li class="ml">
+          <span class="mi"><a href="/clients.html">Clients</a></span>
+        </li>
+        <li class="ml">
+          <span class="mi"><a href="/about-us.html">About</a></span>
+        </li>
+        <li class="ml">
+          <span class="mi"><a href="/contact-us.html">Contact</a></span>
+        </li>
+      </ul>
+      <div class="mnav__foot">
+        <a href="mailto:nowlevelup00@gmail.com">nowlevelup00@gmail.com</a
+        ><a href="tel:+919701602493">IND: +91 97016 02493</a>
+        <button type="button" class="btn" data-quote>
+          <span>Get a Quote</span
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="square"
+            aria-hidden="true"
+          >
+            <path d="M7 17 17 7M8 7h9v9" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="pt" aria-hidden="true">
+      <img src="/assets/img/nlu-mark-192.webp" width="64" height="64" alt="" />
+    </div>
+    <div class="cur" aria-hidden="true">
+      <div class="cur__ring"><span></span></div>
+      <div class="cur__dot"></div>
+    </div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="stage" aria-hidden="true"></div>
+    <div class="stage-fallback" aria-hidden="true">
+      <img
+        src="/assets/img/nlu-mark-192.webp"
+        width="192"
+        height="192"
+        alt=""
+      />
+    </div>
+    <main id="main" tabindex="-1">
+      <section class="hero" data-pose="hero" aria-label="Introduction">
+        <div class="hero__top">
+          <!-- <p class="hero__kick" data-in>
+            Consulting, Programming, &amp; Design
+          </p> -->
+          <!-- <p class="hero__tag" data-in>
+            We support growth<br />of your business
+          </p> -->
+        </div>
+        <div class="hero__h">
+          <h1 class="display" style="visibility: hidden">
+            <span class="row">We turn great</span
+            ><span class="row row--o"><span class="outl">ideas</span> into</span
+            ><span class="row"><em>working</em> products.</span>
+          </h1>
+        </div>
+        <div class="hero__bot">
+          <div>
+            <p class="hero__copy" data-in>
+              We are a creative digital agency that blends
+              <strong>strategy, design, and technology</strong> to deliver
+              intelligent brand solutions. We focus on good communication and
+              understanding your business.
             </p>
-            <p class="hero-copy">
-                We turn great ideas into working products.<br/>
-                We focus on good communication and understanding your business.
-            </p>
-            <button type="button" class="hero-cta quote-open-btn">Get a Quote</button>
+            <div class="hero__act" data-in style="margin-top: 26px">
+              <button type="button" class="btn" data-quote data-magnetic>
+                <span>Get a Quote</span
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="square"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" />
+                </svg></button
+              ><a class="btn btn--ghost" href="/our-work/"
+                ><span>See our work</span></a
+              >
+            </div>
+          </div>
+          <div class="scroll-ind" data-in aria-hidden="true">
+            <span>Scroll</span><i></i>
+          </div>
         </div>
-        <div id="lionCanvas" class="custom-logo-canvas" aria-hidden="true">
-            <div id="levelUpLottieCanvas"></div>
+      </section>
+
+      <section
+        class="sec intro sec--clear"
+        data-pose="intro"
+        aria-labelledby="intro-h"
+      >
+        <div class="wrap">
+          <p class="eyebrow" id="intro-h" style="margin-bottom: 34px">
+            Now Level Up
+          </p>
+          <p class="intro__t">
+            As a forward-thinking digital agency, we collaborate with brands to
+            design intuitive experiences, leverage technology, and drive
+            meaningful business growth.
+          </p>
+          <div class="intro__meta">
+            <span></span>
+            <div>
+              <p>
+                Now level up is about taking action when it matters most. It’s a
+                shift from waiting to evolving using insight, intention, and
+                smart decisions to create meaningful progress in the present.
+              </p>
+              <a class="link-u" style="margin-top: 26px" href="/about-us.html"
+                >About us</a
+              >
+            </div>
+          </div>
         </div>
-        <div id="particles-js"></div>
-    </div>
-    <!-- Banner Ends -->
+      </section>
 
-    <!-- Who we are Starts -->
-    <div class="who-we-are-box grid">
-        <div class="lionAnimTriggerEnd"></div>
-        <div class="container">
-            <div class="row flex-c wwr-animation-ct">
-                <div class="w100 wwr-content stopSec">
-                    <div class="h-cont fadeInUp">
-                        <h2 class="hdg1" data-delay="0.2">We are a creative digital agency that blends strategy, design,
-                            and technology to deliver intelligent brand solutions.</h2>
-                    </div>
-                </div>
-                <div class="w100 wwr-animation">
-                    <div class="h-img whoWeAreImg">
-                        <div id="whoWeAreCanvas" class="lightAnim"></div>
-                        <div id="whoWeAreCanvasDark" class="darkAnim"></div>
-                        <div class="wwa wwa1"></div>
-                        <div class="wwa wwa2"></div>
-                        <div class="wwa wwa3"></div>
-                    </div>
-                </div>
+      <section
+        class="svc sec--clear"
+        data-pose="svc"
+        id="services"
+        aria-label="Services"
+      >
+        <div class="svc__pin">
+          <div class="svc__head">
+            <p class="eyebrow">Services</p>
+            <p class="svc__count"><b>01</b> / 03</p>
+          </div>
+          <div class="svc__stage">
+            <div class="svc__p">
+              <span class="num">01 — Design</span>
+              <h2 class="display"><span>Design</span></h2>
+              <p class="svc__desc">
+                Where art enthusiasts &amp; tech freaks connect via innovative
+                ideas.
+              </p>
+              <div class="svc__list">
+                <a class="chip" href="/design/ui-design-services.html"
+                  >UI Design</a
+                ><a class="chip" href="/design/ux-design-services.html"
+                  >UX Design</a
+                ><a class="chip" href="/design/ux-consultancy.html"
+                  >UX Consultancy</a
+                ><a class="chip" href="/design/website-design-system.html"
+                  >Design System</a
+                ><a class="chip" href="/design/ux-animation-services.html"
+                  >Animation</a
+                ><a class="chip" href="/design/illustrations-services.html"
+                  >Illustrations</a
+                >
+              </div>
             </div>
+            <div class="svc__p">
+              <span class="num">02 — Technology</span>
+              <h2 class="display"><span class="o">Tech</span></h2>
+              <p class="svc__desc">
+                Web, software and mobile — front-end to back-end.
+              </p>
+              <div class="svc__list">
+                <button type="button" class="chip" data-quote>
+                  Web Development</button
+                ><button type="button" class="chip" data-quote>Softwares</button
+                ><button type="button" class="chip" data-quote>
+                  Mobile Apps</button
+                ><button type="button" class="chip" data-quote>Web Apps</button
+                ><button type="button" class="chip" data-quote>Front-end</button
+                ><button type="button" class="chip" data-quote>Back-end</button>
+              </div>
+            </div>
+            <div class="svc__p">
+              <span class="num">03 — Marketing</span>
+              <h2 class="display"><span>Marketing</span></h2>
+              <p class="svc__desc">
+                We deliver creative, strategic and innovative solutions to help
+                brands.
+              </p>
+              <div class="svc__list">
+                <a class="chip" href="/marketing/branding-services.html"
+                  >Branding</a
+                ><button type="button" class="chip" data-quote>
+                  Brand Name</button
+                ><button type="button" class="chip" data-quote>
+                  Brand Guidelines</button
+                ><button type="button" class="chip" data-quote>Strategy</button
+                ><a class="chip" href="/marketing/digital-marketing/"
+                  >Digital Marketing</a
+                ><a class="chip" href="/marketing/seo-services.html">S.E.O.</a>
+              </div>
+            </div>
+          </div>
+          <div class="svc__foot">
+            <div class="svc__bar"><i></i></div>
+            <a class="svc__ec link-u" href="/ecommerce/"
+              >E-commerce · Launch &amp; grow on marketplaces</a
+            >
+          </div>
         </div>
-    </div>
-    <!-- Who we are Ends -->
+      </section>
 
-    <!-- Service Section Starts -->
-    <div class="hs-box grid stopSec">
-        <div class="hs-service-trigger-1"></div>
-        <div class="container">
-            <div class="hs-service hs-service-1 stopSec">
-                <div class="hs-service-in">
-                    <h2>
-                        <span class="hsDotBox"><span class="hsdot hsdot-1"></span></span> <b>Design</b>
-                    </h2>
-                    <h2 class="hsTrigBtn">
-                        <span class="hsDotBox"><span class="hsdot hsdot-2"></span></span> <b>Technology</b>
-                    </h2>
-                    <h2 class="hsTrigBtn">
-                        <span class="hsDotBox"><span class="hsdot hsdot-3"></span></span> <b>Marketing</b>
-                    </h2>
-                    <span class="h-serv-ul-dummy"></span>
-                    <ul class="h-serv-ul-1">
-                        <li><a>UI Design</a></li>
-                        <li><a>UX Design</a></li>
-                        <li><a>UX Consultancy</a></li>
-                        <li><a>Design System</a></li>
-                        <li><a>Animation</a></li>
-                        <li><a>Illustrations</a></li>
-                    </ul>
-                    <div class="hs-img-mob-up">
-                        <div class="hs-img-mob hs-img-mob-1">
-                            <div class="hs-service-mob-canvas lightAnim" id="hs-service-1-mob-canvas"></div>
-                            <div class="hs-service-mob-canvas darkAnim" id="hs-service-1-mob-canvas-dark"></div>
-
-                            <div class="hs-line-mob"></div>
-                            <div class="hs-ellipse-mob"></div>
-                        </div>
-                    </div>
+      <section
+        class="work sec--paper"
+        data-pose="void"
+        id="work"
+        aria-label="Featured work"
+      >
+        <div class="work__pin">
+          <div class="work__head">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 18px">Featured work</p>
+              <h2 class="display">Selected<br />work</h2>
+            </div>
+            <a class="link-u" href="/our-work/">All work</a>
+          </div>
+          <div class="work__track">
+            <a
+              class="wc"
+              href="/our-work/"
+              data-cursor="View"
+              aria-label="Gangsta — Men&#x27;s Clothing brand"
+            >
+              <div
+                class="wc__img"
+                data-n="01"
+                style="--c1: #2b1210; --c2: #0d0d10"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Gangsta</div>
+                <img
+                  class="is-contain"
+                  src="/img/work/gangsta-homescreen.png"
+                  alt="Gangsta project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Gangsta</h3>
+                  <p>Men&#x27;s Clothing brand</p>
                 </div>
-            </div>
-            <div class="hs-service hs-service-mob hs-service-2 stopSec">
-                <div class="hs-service-in">
-                    <h2>
-                        <span class="hsDotBox"><span class="hsdot hsdot-2"></span></span> <b>Technology</b>
-                    </h2>
-                    <ul class="h-serv-ul-2">
-                        <li><a>Web Development</a></li>
-                        <li><a>Softwares</a></li>
-                        <li><a>Mobile Apps</a></li>
-                        <li><a>Web Apps</a></li>
-                        <li><a>Front-end</a></li>
-                        <li><a>Back-end</a></li>
-                    </ul>
-                    <div class="hs-img-mob-up">
-                        <div class="hs-img-mob hs-img-mob-2">
-                            <div class="hs-service-mob-canvas lightAnim" id="hs-service-2-mob-canvas"></div>
-                            <div class="hs-service-mob-canvas-dark darkAnim" id="hs-service-2-mob-canvas-dark"></div>
-                            <div class="hs-line-mob"></div>
-                            <div class="hs-ellipse-mob"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="hs-service hs-service-mob hs-service-3 stopSec">
-                <div class="workTriggerStart"></div>
-                <div class="hs-service-in">
-                    <h2>
-                        <span class="hsDotBox"><span class="hsdot hsdot-3 hsdot-3a"></span></span>
-                        <b>Marketing</b>
-                    </h2>
-                    <ul class="h-serv-ul-3">
-                        <li><a>Branding</a></li>
-                        <li><a>Brand Name</a></li>
-                        <li><a>Brand Guidelines</a></li>
-                        <li><a>Strategy</a></li>
-                        <li><a>Digital Marketing</a></li>
-                        <li><a>S.E.O.</a></li>
-                    </ul>
-                    <div class="hs-img-mob-up">
-                        <div class="hs-img-mob hs-img-mob-3">
-                            <div class="hs-service-mob-canvas lightAnim" id="hs-service-3-mob-canvas"></div>
-                            <div class="hs-service-mob-canvas-dark darkAnim" id="hs-service-3-mob-canvas-dark"></div>
-                            <div class="hs-line-mob"></div>
-                            <div class="hs-ellipse-mob"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <div class="hs-img-box-up">
-                <div class="hs-img-box">
-                    <div class="hs-line"></div>
-                    <div class="hs-ellipse"></div>
-                    <div class="hs-img hs-1-img">
-                        <div id="hs-service-1-canvas" class="lightAnim"></div>
-                        <div id="hs-service-1-canvas-dark" class="darkAnim"></div>
-                    </div>
-                    <div class="hs-img hs-2-img">
-                        <div id="hs-service-2-canvas" class="lightAnim"></div>
-                        <div id="hs-service-2-canvas-dark" class="darkAnim"></div>
-                    </div>
-                    <div class="hs-img hs-3-img">
-                        <div id="hs-service-3-canvas" class="lightAnim"></div>
-                        <div id="hs-service-3-canvas-dark" class="darkAnim"></div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Service Section Ends -->
-
-    <!-- Work Section Starts -->
-    <div class="h-work-hdn-box grid">
-        <div class="stopSec stopSecAbs stopSecWork"></div>
-        <div class="workTriggerEnd"></div>
-
-        <div class="container">
-            <div class="h-cont">
-                <h2 class="hdg1" data-delay="0.1"> As a forward-thinking digital agency, we collaborate with brands to design intuitive experiences,
-                    leverage technology, and drive meaningful business growth. </h2>
-            </div>
-        </div>
-    </div>
-    <div class="h-work-box section-padding home-page-work">
-        <div class="h-work-up">
-            <div class="swiper-container work-swiper-container">
-                <div class="swiper-wrapper">
-                    <div class="swiper-slide">
-                        <a href="our-work/index.html" class="d-block">
-                            <div class="h-work h-work-1">
-                                <div class="h-work-pt h-work-pt-1"></div>
-                                <div class="h-work-pt-end h-work-pt-end-1"></div>
-                                <!-- Gangsta Start -->
-                                <div class="h-work-cont">
-                                    <h4>Gangsta Website</h4>
-                                    <p>Men's Clothing brand</p>
-                                    <ul>
-                                        <li>UI/UX</li>
-                                        <li>Website Development</li>
-                                    </ul>
-                                </div>
-                                <div class="hwork-img">
-                                    <img class="lazy" loading="lazy"
-                                         src="./img/work/gangsta-homescreen.png"
-                                         alt="Gangsta website design case study"/>
-                                </div>
-                                <!-- Gangsta End -->
-                            </div>
-                        </a>
-                    </div>
-                    <div class="swiper-slide">
-                        <a href="our-work/index.html" class="d-block">
-                            <div class="h-work h-work-2">
-                                <div class="h-work-pt h-work-pt-2"></div>
-                                <div class="h-work-pt-end h-work-pt-end-2"></div>
-                                <!-- Lyychee START -->
-                                <div class="h-work-cont">
-                                    <h4>Lyychee Website</h4>
-                                    <p>Jewellery Brand</p>
-                                    <ul>
-                                        <li>UI/UX</li>
-                                        <li>Website Development</li>
-                                    </ul>
-                                </div>
-                                <div class="hwork-img">
-                                    <img class="lazy" loading="lazy"
-                                         src="./img/work/lyychee-homescreen.png"
-                                         alt="Lyychee website design case study"/>
-                                </div>
-                                <!-- Lyychee END -->
-                            </div>
-                        </a>
-                    </div>
-                    <div class="swiper-slide">
-                        <a href="our-work/index.html" class="d-block">
-                            <div class="h-work h-work-3">
-                                <div class="h-work-pt h-work-pt-3"></div>
-                                <div class="h-work-pt-end h-work-pt-end-3"></div>
-                                <div class="h-work-cont">
-                                    <h4>Galacon Website</h4>
-                                    <p>Infrastructure development brand</p>
-                                    <ul>
-                                        <li>UI/UX</li>
-                                        <li>Website Development</li>
-                                    </ul>
-                                </div>
-                                <div class="hwork-img">
-                                    <img class="lazy" loading="lazy"
-                                         src="./img/work/galacon-homescreen.png"
-                                         alt="Galacon website design case study"/>
-                                </div>
-                            </div>
-                        </a>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="h-work-btn"></div>
-    </div>
-    <!-- Work Section Ends -->
-
-    <!-- Our Expertise Starts -->
-    <div class="h-expertise-box grid">
-        <div class="stopSec stopSecAbs stopSecExpertise"></div>
-        <div class="container">
-            <div class="founderTriggerStart"></div>
-            <div class="founderTriggerEnd"></div>
-            <div class="h-cont fadeInUp" data-delay="0.1">
-                <h4>170+ projects delivered</h4>
-                <h5>and counting more..</h5>
-            </div>
-            <div class="h-img expertiseImg">
-                <div id="mapCanvas" class="lightAnim"></div>
-                <div id="mapCanvasDark" class="darkAnim"></div>
-                <div class="exp exp1"></div>
-                <div class="exp exp2"></div>
-                <div class="exp exp3"></div>
-            </div>
-            <ul>
-                <li><a>Foodtech</a></li>
-                <li><a>Fintech</a></li>
-                <li><a>Healthtech</a></li>
-                <li><a>Ai Bots</a></li>
-                <li><a>Traveltech</a></li>
-                <li><a>ECom</a></li>
-                <li><a>Realtech</a></li>
-                <li><a>Edtech</a></li>
-            </ul>
-        </div>
-    </div>
-    <!-- Our Expertise Ends -->
-
-    <!-- Founder Starts -->
-    <div class="h-founder-box stopSec">
-        <div class="founderRefPt">
-            <div class="frp frp1"></div>
-            <div class="frp frp2"></div>
-            <div class="frp frp3"></div>
-        </div>
-        <div class="container">
-            <div class="row">
-                <div class="w100">
-                    <div class="meet-founder-box fadeIn" data-delay="0.1">
-                        <h6>
-                            Meet <br/>
-                            the <br/>
-                            Founder
-                        </h6>
-                        <div class="founder-pic-box">
-                            <div class="fndrRefPt">
-                                <div class="fndr fndr1"></div>
-                                <div class="fndr fndr2"></div>
-                                <div class="fndr fndr3"></div>
-                            </div>
-                            <h4>Sai Chaitanya</h4>
-                            <p>
-                                Founder at Now Level Up. <br/>
-                            </p>
-                        </div>
-                    </div>
-                </div>
-                <div class="w100">
-                    <div class="founder-box fadeIn" data-delay="0.1">
-                        <div class="founder-in">
-                            <h6>What Clients say</h6>
-
-                            <div class="swiper-container founder-swiper-container">
-                                <div class="swiper-wrapper">
-                                    <div class="swiper-slide">
-                                        <div class="hf-container">
-                                            <div class="hf-box">
-                                                <div class="hf-img">
-                                                    <img src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/kamlesh-dixit.jpg"
-                                                         loading="lazy" alt="Kamlesh Dixit - Deloitte"/>
-                                                </div>
-                                                <p>
-                                                    Kamlesh Dixit
-                                                    <span>Management Consultant - Deloitte</span>
-                                                </p>
-                                            </div>
-                                            <div class="hf-cont">
-                                                <div class="h-quote"><img src="https://leo9studio.com/img/quote.svg"
-                                                                          alt="Quote" loading="lazy"/></div>
-                                                <div class="h-stars"><img src="https://leo9studio.com/img/stars.svg"
-                                                                          alt="Starts" loading="lazy"/></div>
-                                                <p> Now Level Up is a reliable, tech savvy and creative group to work
-                                                    with. Their creative insights, combined with superb technical
-                                                    capabilities make them a great team. I would recommend Now Level Up
-                                                    team without hesitation. </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="hf-container">
-                                            <div class="hf-box">
-                                                <div class="hf-img">
-                                                    <img src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/amit-singh.jpg"
-                                                         loading="lazy" alt="Amit Singh - boodmo.com"/>
-                                                </div>
-                                                <p>
-                                                    Amit Singh
-                                                    <span>C.E.O. - Investica</span>
-                                                </p>
-                                            </div>
-                                            <div class="hf-cont">
-                                                <div class="h-quote"><img src="https://leo9studio.com/img/quote.svg"
-                                                                          alt="Quote" loading="lazy"/></div>
-                                                <div class="h-stars"><img src="https://leo9studio.com/img/stars.svg"
-                                                                          alt="Starts" loading="lazy"/></div>
-                                                <p> Now Level Up is one of the few Design agencies that understand the
-                                                    financial services industry's inner workings. They're an incredible
-                                                    agency that “knows it”. The team Now Level Up is killing it and
-                                                    bringing UI/UX Designs to the forefront of a whole industry's
-                                                    digital transformation. </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="hf-container">
-                                            <div class="hf-box">
-                                                <div class="hf-img">
-                                                    <img src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/client-rob.jpg"
-                                                         alt="Robb Fahrion - FVG" loading="lazy"/>
-                                                </div>
-                                                <p>
-                                                    Robb Fahrion
-                                                    <span>C.E.O. - FVG</span>
-                                                </p>
-                                            </div>
-                                            <div class="hf-cont">
-                                                <div class="h-quote"><img src="https://leo9studio.com/img/quote.svg"
-                                                                          alt="Quote" loading="lazy"/></div>
-                                                <div class="h-stars"><img src="https://leo9studio.com/img/stars.svg"
-                                                                          alt="Starts" loading="lazy"/></div>
-                                                <p> Team Now Level Up works tirelessly to get deliverables to meet all
-                                                    client needs. Their organization should be trusted because they’ve
-                                                    continued to deliver quality over and over again. </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="hf-container">
-                                            <div class="hf-box">
-                                                <div class="hf-img">
-                                                    <img src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/client-kapil.jpg"
-                                                         loading="lazy" alt="Kapil Pershad - Payzli"/>
-                                                </div>
-                                                <p>
-                                                    Kapil Pershad
-                                                    <span>C.T.O. - Payzli</span>
-                                                </p>
-                                            </div>
-                                            <div class="hf-cont">
-                                                <div class="h-quote"><img src="https://leo9studio.com/img/quote.svg"
-                                                                          alt="Quote" loading="lazy"/></div>
-                                                <div class="h-stars"><img src="https://leo9studio.com/img/stars.svg"
-                                                                          alt="Starts" loading="lazy"/></div>
-                                                <p> I think the most impressive thing is their value proposition. The
-                                                    entire team is quite talented and are able to bring a very level of
-                                                    UX and UI design to the project at very fair pricing. </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="hf-container">
-                                            <div class="hf-box">
-                                                <div class="hf-img">
-                                                    <img src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/client-tanay.jpg"
-                                                         loading="lazy" alt="Tanay Chotani - Travelxp.com"/>
-                                                </div>
-                                                <p>
-                                                    Tanay Chotani
-                                                    <span>C.E.O. - Travelxp.com </span>
-                                                </p>
-                                            </div>
-                                            <div class="hf-cont">
-                                                <div class="h-quote"><img src="https://leo9studio.com/img/quote.svg"
-                                                                          alt="Quote" loading="lazy"/></div>
-                                                <div class="h-stars"><img src="https://leo9studio.com/img/stars-4.svg"
-                                                                          alt="Starts" loading="lazy"/></div>
-                                                <p>Some of the biggest advantages Now Level Up has is that design is at
-                                                    the core of their thinking and company.</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="hf-container">
-                                            <div class="hf-box">
-                                                <div class="hf-img">
-                                                    <img src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/ryan-denman.jpg"
-                                                         alt="Ryan Denman - Homsby" loading="lazy"/>
-                                                </div>
-                                                <p>
-                                                    Ryan Denman
-                                                    <span>Co-Founder - Homsby</span>
-                                                </p>
-                                            </div>
-                                            <div class="hf-cont">
-                                                <div class="h-quote"><img src="https://leo9studio.com/img/quote.svg"
-                                                                          alt="Quote" loading="lazy"/></div>
-                                                <div class="h-stars"><img src="https://leo9studio.com/img/stars.svg"
-                                                                          alt="Starts" loading="lazy"/></div>
-                                                <p>
-                                                    They delivered to us exactly what we were looking for.
-                                                    <br/>
-                                                    Now Level Up was one of the few one stop shops that was able to
-                                                    provide us with an end to end solution and could deliver the results
-                                                    we were expecting.
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="hf-container">
-                                            <div class="hf-box">
-                                                <div class="hf-img">
-                                                    <img src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/yevgen-sokolnikov.webp"
-                                                         loading="lazy" alt="Yevgen Sokolnikov - boodmo.com"/>
-                                                </div>
-                                                <p>
-                                                    Yevgen Sokolnikov
-                                                    <span>C.E.O. - boodmo.com</span>
-                                                </p>
-                                            </div>
-                                            <div class="hf-cont">
-                                                <div class="h-quote"><img src="https://leo9studio.com/img/quote.svg"
-                                                                          alt="Quote" loading="lazy"/></div>
-                                                <div class="h-stars"><img src="https://leo9studio.com/img/stars.svg"
-                                                                          alt="Starts" loading="lazy"/></div>
-                                                <p>Thanks to Now Level Up's work, the website's long checkout time has
-                                                    been cut down to one minute helping the client increase its
-                                                    business.</p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                    <div class="swiper-slide">
-                                        <div class="hf-container">
-                                            <div class="hf-box">
-                                                <div class="hf-img">
-                                                    <img src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/pradeep-kumaar.webp"
-                                                         loading="lazy" alt="Pradeep Kumaar - StanVentures"/>
-                                                </div>
-                                                <p>
-                                                    Pradeep Kumaar
-                                                    <span>C.E.O. - StanVentures</span>
-                                                </p>
-                                            </div>
-                                            <div class="hf-cont">
-                                                <div class="h-quote"><img src="https://leo9studio.com/img/quote.svg"
-                                                                          alt="Quote" loading="lazy"/></div>
-                                                <div class="h-stars"><img src="https://leo9studio.com/img/stars.svg"
-                                                                          alt="Starts" loading="lazy"/></div>
-                                                <p>
-                                                    The way they think from a user's point of view is impressive.
-                                                    <br/>
-                                                    Great designers and will take your project as their own company
-                                                    project to deliver best Designs from Day One!
-                                                </p>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="founder-pagination swiper-pagination"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Blogs Ends -->
-
-    <!-- FAQ Starts -->
-    <div class="h-faq-box grid section-padding faq">
-        <div class="container">
-            <div class="h-faq-title-row fadeInUp" data-delay="0.1">
-                <h2>FAQs</h2>
-                <span class="faq-dots" aria-hidden="true">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </span>
-            </div>
-            <div class="faq-tabs-wrapper-wrap fadeInUp" data-delay="0.15">
-                <ul class="faq-tabs-wrapper">
-                    <li class="faq-tab active" data-target="faqTab1">UI/UX Design Company</li>
-                    <li class="faq-tab" data-target="faqTab2">UI/UX Design Process</li>
-                    <li class="faq-tab" data-target="faqTab3">UI/UX Design Service</li>
-                    <li class="faq-tab" data-target="faqTab4">UI/UX - Web &amp; Mobile</li>
+                <ul class="wc__tags">
+                  <li>UI/UX</li>
+                  <li>Website Development</li>
                 </ul>
-            </div>
-
-            <div id="faqTab1" class="faq-tab-content active">
-                <div class="blog-cl-box">
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>What are your areas of focus as a leading UI/UX design company in India?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>We focus on end-to-end UI/UX design &mdash; from research and wireframes to high-fidelity interfaces and design systems &mdash; across web and mobile. With 170+ projects delivered, our work spans Fintech, Healthtech, Foodtech, Traveltech, Edtech, E-commerce, Real estate tech and AI-driven products.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>What separates Now Level Up from other top UI/UX design agencies?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>We combine design craft with behavior science and neuromarketing insight, so every screen is built to look good and perform. Add to that transparent communication, a dedicated in-house team, and a process built around measurable business outcomes, not just aesthetics.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Does Now Level Up have experience working with large corporate organisations in UX/UI design?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes. We've partnered with established enterprises and high-growth companies across fintech, e-commerce and B2B SaaS, helping them scale complex products while keeping the experience simple for their end users.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Does Now Level Up work with startups in UX/UI design?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Absolutely. We work with early-stage founders on MVP design and rapid prototyping, and with growth-stage startups on scaling their product design as their user base expands.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Why should we onboard Now Level Up? What's special about you?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>We bring design, technology and marketing together under one roof, backed by a proven track record of 170+ projects delivered. That means fewer handoffs, faster turnarounds, and a team that's invested in your product's success, not just the deliverables.</p>
-                        </div>
-                    </div>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/"
+              data-cursor="View"
+              aria-label="Lyychee — Jewellery Brand"
+            >
+              <div
+                class="wc__img"
+                data-n="02"
+                style="--c1: #12142e; --c2: #0b0b10"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Lyychee</div>
+                <img
+                  class="is-contain"
+                  src="/img/work/lyychee-homescreen.png"
+                  alt="Lyychee project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Lyychee</h3>
+                  <p>Jewellery Brand</p>
                 </div>
-            </div>
-
-            <div id="faqTab2" class="faq-tab-content">
-                <div class="blog-cl-box">
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>What does your UI/UX design process look like from start to finish?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>We start with discovery and research, move into wireframes and information architecture, then design high-fidelity UI and interactive prototypes, and close with usability testing and handoff-ready assets for development.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>How long does a typical UI/UX design project take?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Timelines vary with scope, but most projects run 4-10 weeks from kickoff to final handoff. We'll share a clear timeline once we understand your product and goals.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>How many rounds of revisions are included in your design process?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>We build structured feedback rounds into every phase of the project, so revisions happen early and often rather than at the very end, keeping the process collaborative and on schedule.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Do you involve clients throughout the design process?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes, we treat you as part of the team. You'll review work at every major milestone, from wireframes to final UI, so there are no surprises at handoff.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>What tools do you use for UI/UX design and prototyping?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>We work with industry-standard tools like Figma for design and prototyping, along with research and collaboration tools suited to your project's needs.</p>
-                        </div>
-                    </div>
+                <ul class="wc__tags">
+                  <li>UI/UX</li>
+                  <li>Website Development</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/"
+              data-cursor="View"
+              aria-label="Galacon — Infrastructure development brand"
+            >
+              <div
+                class="wc__img"
+                data-n="03"
+                style="--c1: #0f2420; --c2: #0a0d0c"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Galacon</div>
+                <img
+                  class="is-contain"
+                  src="/img/work/galacon-homescreen.png"
+                  alt="Galacon project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Galacon</h3>
+                  <p>Infrastructure development brand</p>
                 </div>
-            </div>
-
-            <div id="faqTab3" class="faq-tab-content">
-                <div class="blog-cl-box">
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>What UI/UX design services does Now Level Up offer?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Our services span UI design, UX design, UX research, UX writing, design systems, animation, iconography and illustrations &mdash; everything needed to take a product from concept to a polished, ready-to-build interface.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Do you offer UX research and usability testing?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes, user research and usability testing are built into our process, helping us validate design decisions with real user feedback before development begins.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Can you help redesign an existing product, or only build from scratch?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Both. We regularly audit and redesign existing products to fix usability issues and modernise the experience, alongside designing new products from the ground up.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Do you provide design systems and style guides?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes, we build scalable design systems and UI guidelines so your product stays visually consistent as your team and feature set grow.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Do your design services include front-end development?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes, alongside design we offer UI and web development, so your interface can go from prototype to a fully built, functioning product with the same team.</p>
-                        </div>
-                    </div>
+                <ul class="wc__tags">
+                  <li>UI/UX</li>
+                  <li>Website Development</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/alphabee.html"
+              data-cursor="View"
+              aria-label="Alphabee — Insights to shortlist fundamentally strong stocks and invest for long-term wealth creation."
+            >
+              <div
+                class="wc__img"
+                data-n="04"
+                style="--c1: #2a2010; --c2: #0d0c0a"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Alphabee</div>
+                <img
+                  src="https://leo9studio.com/img/case-study/alphabee/app_design_company_leo9_studio.png"
+                  alt="Alphabee project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Alphabee</h3>
+                  <p>
+                    Insights to shortlist fundamentally strong stocks and invest
+                    for long-term wealth creation.
+                  </p>
                 </div>
-            </div>
-
-            <div id="faqTab4" class="faq-tab-content">
-                <div class="blog-cl-box">
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Do you design for both web and mobile platforms?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes, we design websites, web apps and native mobile apps, tailoring each experience to how users actually interact with that platform.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>How is mobile app UI/UX design different from website design?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Mobile design accounts for smaller screens, touch interactions, and platform-specific navigation patterns, while web design has more room for complex layouts and needs to work across many screen sizes and browsers.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Do you design responsive websites that work across all devices?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes, every website we design is responsive by default, so it adapts cleanly across desktop, tablet and mobile screens.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Can you design for both iOS and Android apps?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes, we design for both platforms, adapting the interface to each one's conventions while keeping your brand experience consistent across devices.</p>
-                        </div>
-                    </div>
-                    <div class="blog-cl">
-                        <div class="bl-hdn">
-                            <div class="bl-icon"></div>
-                            <h3>Do you follow platform-specific design guidelines like Material Design and Apple HIG?</h3>
-                        </div>
-                        <div class="bl-cont">
-                            <p>Yes, we design within Google's Material Design and Apple's Human Interface Guidelines where relevant, so your app feels native and intuitive on each platform.</p>
-                        </div>
-                    </div>
+                <ul class="wc__tags">
+                  <li>UI UX</li>
+                  <li>Web</li>
+                  <li>Mobile</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/bmw.html"
+              data-cursor="View"
+              aria-label="BMW — BMW Connect makes your on-the-go lifestyle effortless."
+            >
+              <div
+                class="wc__img"
+                data-n="05"
+                style="--c1: #241230; --c2: #0c0a0f"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">BMW</div>
+                <img
+                  src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/case-study/bmw/app_design_company_leo9_studio.png"
+                  alt="BMW project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>BMW</h3>
+                  <p>BMW Connect makes your on-the-go lifestyle effortless.</p>
                 </div>
+                <ul class="wc__tags">
+                  <li>UI UX</li>
+                  <li>Mobile</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/hunger-pack.html"
+              data-cursor="View"
+              aria-label="Hunger Pack — We spiked downloads by building a super immersive startup brand."
+            >
+              <div
+                class="wc__img"
+                data-n="06"
+                style="--c1: #10222e; --c2: #0a0c0f"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Hunger Pack</div>
+                <img
+                  src="https://leo9studio.com/img/case-study/hunger-pack/ban_brand_identity_designer_leo9_studio.png"
+                  alt="Hunger Pack project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Hunger Pack</h3>
+                  <p>
+                    We spiked downloads by building a super immersive startup
+                    brand.
+                  </p>
+                </div>
+                <ul class="wc__tags">
+                  <li>UI UX</li>
+                  <li>Web</li>
+                  <li>Mobile</li>
+                  <li>Branding</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/nirmal-bang.html"
+              data-cursor="View"
+              aria-label="Nirmal Bang — Engineered Investment Experience."
+            >
+              <div
+                class="wc__img"
+                data-n="07"
+                style="--c1: #2e1420; --c2: #0f0a0c"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Nirmal Bang</div>
+                <img
+                  src="https://leo9studio.com/img/case-study/nirmal-bang/banner_ui_ux_designing_leo9_studio.png"
+                  alt="Nirmal Bang project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Nirmal Bang</h3>
+                  <p>Engineered Investment Experience.</p>
+                </div>
+                <ul class="wc__tags">
+                  <li>UI UX</li>
+                  <li>Mobile</li>
+                  <li>Branding</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/payzli.html"
+              data-cursor="View"
+              aria-label="Payzli — Payment processing for the beauty and wellness industry."
+            >
+              <div
+                class="wc__img"
+                data-n="08"
+                style="--c1: #16200f; --c2: #0b0d0a"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Payzli</div>
+                <img
+                  src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/case-study/payzli/banner_web_design_agency_leo9_studio.png"
+                  alt="Payzli project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Payzli</h3>
+                  <p>
+                    Payment processing for the beauty and wellness industry.
+                  </p>
+                </div>
+                <ul class="wc__tags">
+                  <li>UI UX</li>
+                  <li>Web</li>
+                  <li>Development</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/reckrut.html"
+              data-cursor="View"
+              aria-label="Reckrut — Hiring &amp; staffing solutions from Joule Consulting Pvt. Ltd."
+            >
+              <div
+                class="wc__img"
+                data-n="09"
+                style="--c1: #1f1f26; --c2: #0b0b0d"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Reckrut</div>
+                <img
+                  src="https://leo9studio.com/img/case-study/reckrut/banner_ios_app_leo9_studio.png"
+                  alt="Reckrut project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Reckrut</h3>
+                  <p>
+                    Hiring &amp; staffing solutions from Joule Consulting Pvt.
+                    Ltd.
+                  </p>
+                </div>
+                <ul class="wc__tags">
+                  <li>UI UX</li>
+                  <li>Web</li>
+                  <li>Branding</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/rigi.html"
+              data-cursor="View"
+              aria-label="Rigi — A user-friendly interface and seamless functionality for Rigi’s website."
+            >
+              <div
+                class="wc__img"
+                data-n="10"
+                style="--c1: #2a150f; --c2: #0c0b0a"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Rigi</div>
+                <img
+                  src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/case-study/rigi/banner_web_design_agency_leo9_studio.webp"
+                  alt="Rigi project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Rigi</h3>
+                  <p>
+                    A user-friendly interface and seamless functionality for
+                    Rigi’s website.
+                  </p>
+                </div>
+                <ul class="wc__tags">
+                  <li>UI UX</li>
+                  <li>Web</li>
+                  <li>Mobile</li>
+                </ul>
+              </div></a
+            ><a
+              class="wc"
+              href="/our-work/travel-xp.html"
+              data-cursor="View"
+              aria-label="Travel XP — Customized Holiday Booking Experience."
+            >
+              <div
+                class="wc__img"
+                data-n="11"
+                style="--c1: #101a2b; --c2: #090a0d"
+              >
+                <div class="wc__bg"></div>
+                <div class="wc__logo" aria-hidden="true">Travel XP</div>
+                <img
+                  src="https://leo9studio.com/img/case-study/travelxp/travelxp_app_design_company_leo9_studio.png"
+                  alt="Travel XP project preview"
+                  loading="lazy"
+                  decoding="async"
+                  onerror="this.remove()"
+                />
+              </div>
+              <div class="wc__meta">
+                <div>
+                  <h3>Travel XP</h3>
+                  <p>Customized Holiday Booking Experience.</p>
+                </div>
+                <ul class="wc__tags">
+                  <li>UI UX</li>
+                  <li>Web</li>
+                  <li>Mobile</li>
+                  <li>Branding</li>
+                </ul>
+              </div></a
+            >
+            <div class="wc wc--end">
+              <p class="eyebrow">More</p>
+              <h3 class="display">We have more awesome work to show</h3>
+              <a class="btn" href="/our-work/"
+                ><span>All work</span
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="square"
+                  aria-hidden="true"
+                >
+                  <path d="M7 17 17 7M8 7h9v9" /></svg
+              ></a>
             </div>
+          </div>
+          <div class="work__prog" aria-hidden="true"><i></i></div>
         </div>
-    </div>
-    <!-- FAQ Ends -->
+      </section>
 
-    <!-- Quote Starts -->
-    <div class="h-quote-box grid section-padding">
-        <div class="quoteMergeTrigger"></div>
-        <div class="container">
-            <div class="h-cont">
-                <h4>
-                    Let’s create a measurable <br/>
-                    impact on your business.
-                </h4>
-                <div class="relative">
-                    <button class="jumpingBtn quote-open-btn button-grd-line">
-                        <span>Design A Quote</span>
-                        <em>Design A Quote</em>
-                    </button>
-                </div>
-            </div>
+      <section class="ind sec--red" data-pose="void" aria-label="Industries">
+        <div class="wrap ind__lab">
+          <p class="eyebrow" style="color: var(--ink)">Industries we work in</p>
         </div>
-    </div>
+        <div class="ind__row" aria-hidden="true">
+          <span>Foodtech</span><span>Fintech</span><span>Healthtech</span
+          ><span>Ai Bots</span><span>Traveltech</span><span>ECom</span
+          ><span>Realtech</span><span>Edtech</span><span>Foodtech</span
+          ><span>Fintech</span><span>Healthtech</span><span>Ai Bots</span
+          ><span>Traveltech</span><span>ECom</span><span>Realtech</span
+          ><span>Edtech</span>
+        </div>
+        <div class="ind__row ind__row--o" aria-hidden="true">
+          <span>Foodtech</span><span>Fintech</span><span>Healthtech</span
+          ><span>Ai Bots</span><span>Traveltech</span><span>ECom</span
+          ><span>Realtech</span><span>Edtech</span><span>Foodtech</span
+          ><span>Fintech</span><span>Healthtech</span><span>Ai Bots</span
+          ><span>Traveltech</span><span>ECom</span><span>Realtech</span
+          ><span>Edtech</span>
+        </div>
+        <ul class="sr-only">
+          <li>Foodtech</li>
+          <li>Fintech</li>
+          <li>Healthtech</li>
+          <li>Ai Bots</li>
+          <li>Traveltech</li>
+          <li>ECom</li>
+          <li>Realtech</li>
+          <li>Edtech</li>
+        </ul>
+        <div class="wrap" style="margin-top: var(--s4)">
+          <a class="link-u" href="/clients.html">Domains we have worked for</a>
+        </div>
+      </section>
 
-    <!-- For Mobile -->
-    <span class="mob-quote-btn-trigger"></span>
-    <!-- Quote Ends -->
+      <section class="sec sec--clear" data-pose="why" aria-labelledby="why-h">
+        <div class="wrap why__g">
+          <div class="why__sticky">
+            <p class="eyebrow" style="margin-bottom: 22px">Why Now Level Up</p>
+            <h2
+              class="display"
+              id="why-h"
+              data-split
+              style="visibility: hidden"
+            >
+              Design.<br />Tech.<br /><span class="red">Growth.</span>
+            </h2>
+          </div>
+          <ul class="why__list">
+            <li>
+              <span class="n">01</span>
+              <div>
+                <h3>Design craft meets behaviour science</h3>
+                <p>
+                  We combine design craft with behavior science and
+                  neuromarketing insight, so every screen is built to look good
+                  and perform.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="n">02</span>
+              <div>
+                <h3>Design, technology and marketing under one roof</h3>
+                <p>
+                  Fewer handoffs, faster turnarounds, and a team that’s invested
+                  in your product’s success, not just the deliverables.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="n">03</span>
+              <div>
+                <h3>Transparent, dedicated, outcome-led</h3>
+                <p>
+                  Transparent communication, a dedicated in-house team, and a
+                  process built around measurable business outcomes, not just
+                  aesthetics.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="n">04</span>
+              <div>
+                <h3>You’re part of the team</h3>
+                <p>
+                  You’ll review work at every major milestone, from wireframes
+                  to final UI, so there are no surprises at handoff.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="n">05</span>
+              <div>
+                <h3>Founder-led delivery</h3>
+                <p>
+                  Every project is personally guided by founder Sai Chaitanya,
+                  ensuring expert strategy, quality execution, and dedicated
+                  support from start to finish.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
 
-    <div class="dots dot1"></div>
-    <div class="dots dot2"></div>
-    <div class="dots dot3"></div>
+      <section
+        class="proc sec--clear"
+        data-pose="proc"
+        id="process"
+        aria-label="Process"
+      >
+        <div class="proc__pin">
+          <div>
+            <p class="eyebrow" style="margin-bottom: 18px">How we work</p>
+            <div class="proc__tabs" role="tablist" aria-label="Process">
+              <button type="button" role="tab" aria-selected="true">
+                Design</button
+              ><button type="button" role="tab" aria-selected="false">
+                Marketing</button
+              ><button type="button" role="tab" aria-selected="false">
+                E-commerce
+              </button>
+            </div>
+          </div>
+          <div class="proc__stage">
+            <div class="proc__big" aria-hidden="true">01</div>
+            <div class="proc__set" data-track="Design">
+              <div class="proc__step">
+                <span class="k">Design · 01</span>
+                <h3 class="display">Empathise</h3>
+                <p>
+                  We strive to be a UI UX agency that decode emotions,
+                  anticipates behaviours, and map journeys before a single line
+                  is drawn.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">Design · 02</span>
+                <h3 class="display">Define</h3>
+                <p>
+                  We blend behavioural insights with structured logic, ensuring
+                  that functions, workflows, and interactions feel intuitive and
+                  conversion-driven
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">Design · 03</span>
+                <h3 class="display">Ideation</h3>
+                <p>
+                  Our UI UX design firm integrates neuromarketing principles
+                  with strategy, shaping roadmaps that don’t just align with
+                  business goals—but influence decisions.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">Design · 04</span>
+                <h3 class="display">Prototype</h3>
+                <p>
+                  We don’t sketch possibilities, we build them considering every
+                  prototype to be a conversation starter, a glimpse into how
+                  users will interact, and connect.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">Design · 05</span>
+                <h3 class="display">Testing</h3>
+                <p>
+                  As a UI and UX company that focuses on behavioural and
+                  cognitive assessments, we understand the importance of
+                  stress-testing; refining usability until it’s effortless.
+                </p>
+              </div>
+            </div>
+            <div class="proc__set" data-track="Marketing" hidden>
+              <div class="proc__step">
+                <span class="k">Marketing · 01</span>
+                <h3 class="display">Research</h3>
+                <p>
+                  At Now Level Up, we develop future-proof brands with
+                  meticulous research to define a business problem by assessing
+                  existing marketing collaterals.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">Marketing · 02</span>
+                <h3 class="display">Positioning</h3>
+                <p>
+                  With brands, we work to co-create the brand’s purpose, vision,
+                  platform, architecture, and brand message matrix by blending
+                  human behavioural patterns with data science.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">Marketing · 03</span>
+                <h3 class="display">Creative</h3>
+                <p>
+                  Right from creating top-notch visual to verbal identity to
+                  guidelines, from brand assets to brand sprints, we help our
+                  clients deliver value-driven brand positioning outcomes.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">Marketing · 04</span>
+                <h3 class="display">Marketing</h3>
+                <p>
+                  We create future-proof brand touchpoints and ensure seamless
+                  interaction between the brand and its users powered by
+                  security and performance.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">Marketing · 05</span>
+                <h3 class="display">Management</h3>
+                <p>
+                  We unlock scalable and accessible solutions for effortless
+                  customer interactions to help brands manage their customers’
+                  pain points by identifying the customer experience gaps and
+                  bringing the brand closer to customers.
+                </p>
+              </div>
+            </div>
+            <div class="proc__set" data-track="E-commerce" hidden>
+              <div class="proc__step">
+                <span class="k">E-commerce · 01</span>
+                <h3 class="display">Discover</h3>
+                <p>
+                  We audit your catalog, channels, and competition to map the
+                  fastest path to scale.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">E-commerce · 02</span>
+                <h3 class="display">Design</h3>
+                <p>
+                  Storefronts, listings, and creative built with a
+                  conversion-first philosophy.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">E-commerce · 03</span>
+                <h3 class="display">Deploy</h3>
+                <p>
+                  Launch across marketplaces and D2C with automation, tracking
+                  and QA in place.
+                </p>
+              </div>
+              <div class="proc__step">
+                <span class="k">E-commerce · 04</span>
+                <h3 class="display">Dominate</h3>
+                <p>
+                  Weekly growth pods, portfolio rebalancing and always-on
+                  marketing to compound results.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div>
+            <div class="proc__lab"><span>Process</span><b>01 / 05</b></div>
+            <div class="proc__rail" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
 
-    <div class="dots dot4"></div>
-    <div class="dots dot5"></div>
-    <div class="dots dot6"></div>
+      <section
+        class="fnd sec sec--paper"
+        data-pose="void"
+        aria-labelledby="fnd-h"
+      >
+        <div class="wrap fnd__g">
+          <div
+            class="fnd__port"
+            role="img"
+            aria-label="Sai Chaitanya — founder portrait placeholder"
+          >
+            <img
+              class="mark"
+              src="/assets/img/nlu-mark-96.webp"
+              alt=""
+              width="78"
+              height="78"
+            /><span class="mono-sc" aria-hidden="true">SC</span>
+          </div>
+          <div class="fnd__txt">
+            <p class="eyebrow">Meet the founder</p>
+            <h2 class="display" id="fnd-h">Sai<br />Chaitanya</h2>
+            <p class="q">
+              Sai Chaitanya is the Founder of Now Level Up, a digital marketing
+              brand focused on driving growth through strategy, creativity, and
+              performance-led solutions.
+            </p>
+            <p class="s">
+              Every project is personally guided by founder Sai Chaitanya,
+              ensuring expert strategy, quality execution, and dedicated support
+              from start to finish.
+            </p>
+            <p class="nm">Sai Chaitanya</p>
+            <p class="rl">Founder, Now Level Up</p>
+          </div>
+        </div>
+      </section>
 
-    <ul class="dotBox">
-        <li class="dotIn1"></li>
-        <li class="dotIn2"></li>
-        <li class="dotIn3"></li>
-        <li class="dotIn4"></li>
-        <li class="dotIn5"></li>
-        <li class="dotIn6"></li>
-        <li class="dotIn7"></li>
-        <li class="dotIn8"></li>
-        <li class="dotIn9"></li>
-        <li class="dotIn10"></li>
-    </ul>
-</div>
-<!-- Main Container Ends -->
+      <section
+        class="sec tst sec--clear"
+        data-pose="void"
+        aria-labelledby="tst-h"
+      >
+        <div class="wrap">
+          <div class="tst__head">
+            <div>
+              <p class="eyebrow" style="margin-bottom: 18px">Testimonials</p>
+              <h2 class="display" id="tst-h">What clients<br />say</h2>
+            </div>
+            <div class="tst__ctl">
+              <button
+                type="button"
+                class="rnd"
+                data-prev
+                aria-label="Previous testimonial"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="square"
+                  aria-hidden="true"
+                >
+                  <path d="M20 12H4M10 6l-6 6 6 6" />
+                </svg></button
+              ><button
+                type="button"
+                class="rnd"
+                data-next
+                aria-label="Next testimonial"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="square"
+                  aria-hidden="true"
+                >
+                  <path d="M4 12h16M14 6l6 6-6 6" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div
+          class="tst__vp"
+          tabindex="0"
+          role="region"
+          aria-roledescription="carousel"
+          aria-label="Client testimonials"
+          style="padding-inline: var(--m)"
+        >
+          <div class="tst__trk">
+            <article class="tq">
+              <blockquote>
+                Now Level Up is a reliable, tech savvy and creative group to
+                work with. Their creative insights, combined with superb
+                technical capabilities make them a great team. I would recommend
+                Now Level Up team without hesitation.
+              </blockquote>
+              <footer>
+                <div class="av">
+                  <span aria-hidden="true">KD</span
+                  ><img
+                    src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/kamlesh-dixit.jpg"
+                    alt="Kamlesh Dixit"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.remove()"
+                  />
+                </div>
+                <div>
+                  <div class="nm">Kamlesh Dixit</div>
+                  <div class="ds">Management Consultant - Deloitte</div>
+                </div>
+              </footer>
+            </article>
+            <article class="tq">
+              <blockquote>
+                Now Level Up is one of the few Design agencies that understand
+                the financial services industry&#x27;s inner workings.
+                They&#x27;re an incredible agency that “knows it”. The team Now
+                Level Up is killing it and bringing UI/UX Designs to the
+                forefront of a whole industry&#x27;s digital transformation.
+              </blockquote>
+              <footer>
+                <div class="av">
+                  <span aria-hidden="true">AS</span
+                  ><img
+                    src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/amit-singh.jpg"
+                    alt="Amit Singh"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.remove()"
+                  />
+                </div>
+                <div>
+                  <div class="nm">Amit Singh</div>
+                  <div class="ds">C.E.O. - Investica</div>
+                </div>
+              </footer>
+            </article>
+            <article class="tq">
+              <blockquote>
+                Team Now Level Up works tirelessly to get deliverables to meet
+                all client needs. Their organization should be trusted because
+                they’ve continued to deliver quality over and over again.
+              </blockquote>
+              <footer>
+                <div class="av">
+                  <span aria-hidden="true">RF</span
+                  ><img
+                    src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/client-rob.jpg"
+                    alt="Robb Fahrion"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.remove()"
+                  />
+                </div>
+                <div>
+                  <div class="nm">Robb Fahrion</div>
+                  <div class="ds">C.E.O. - FVG</div>
+                </div>
+              </footer>
+            </article>
+            <article class="tq">
+              <blockquote>
+                I think the most impressive thing is their value proposition.
+                The entire team is quite talented and are able to bring a very
+                level of UX and UI design to the project at very fair pricing.
+              </blockquote>
+              <footer>
+                <div class="av">
+                  <span aria-hidden="true">KP</span
+                  ><img
+                    src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/client-kapil.jpg"
+                    alt="Kapil Pershad"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.remove()"
+                  />
+                </div>
+                <div>
+                  <div class="nm">Kapil Pershad</div>
+                  <div class="ds">C.T.O. - Payzli</div>
+                </div>
+              </footer>
+            </article>
+            <article class="tq">
+              <blockquote>
+                Some of the biggest advantages Now Level Up has is that design
+                is at the core of their thinking and company.
+              </blockquote>
+              <footer>
+                <div class="av">
+                  <span aria-hidden="true">TC</span
+                  ><img
+                    src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/client-tanay.jpg"
+                    alt="Tanay Chotani"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.remove()"
+                  />
+                </div>
+                <div>
+                  <div class="nm">Tanay Chotani</div>
+                  <div class="ds">C.E.O. - Travelxp.com</div>
+                </div>
+              </footer>
+            </article>
+            <article class="tq">
+              <blockquote>
+                They delivered to us exactly what we were looking for. Now Level
+                Up was one of the few one stop shops that was able to provide us
+                with an end to end solution and could deliver the results we
+                were expecting.
+              </blockquote>
+              <footer>
+                <div class="av">
+                  <span aria-hidden="true">RD</span
+                  ><img
+                    src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/ryan-denman.jpg"
+                    alt="Ryan Denman"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.remove()"
+                  />
+                </div>
+                <div>
+                  <div class="nm">Ryan Denman</div>
+                  <div class="ds">Co-Founder - Homsby</div>
+                </div>
+              </footer>
+            </article>
+            <article class="tq">
+              <blockquote>
+                Thanks to Now Level Up&#x27;s work, the website&#x27;s long
+                checkout time has been cut down to one minute helping the client
+                increase its business.
+              </blockquote>
+              <footer>
+                <div class="av">
+                  <span aria-hidden="true">YS</span
+                  ><img
+                    src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/yevgen-sokolnikov.webp"
+                    alt="Yevgen Sokolnikov"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.remove()"
+                  />
+                </div>
+                <div>
+                  <div class="nm">Yevgen Sokolnikov</div>
+                  <div class="ds">C.E.O. - boodmo.com</div>
+                </div>
+              </footer>
+            </article>
+            <article class="tq">
+              <blockquote>
+                The way they think from a user’s point of view is impressive.
+                Great designers and will take your project as their own company
+                project to deliver best Designs from Day One!
+              </blockquote>
+              <footer>
+                <div class="av">
+                  <span aria-hidden="true">PK</span
+                  ><img
+                    src="https://leo9design.blr1.cdn.digitaloceanspaces.com/img/pradeep-kumaar.webp"
+                    alt="Pradeep Kumaar"
+                    loading="lazy"
+                    decoding="async"
+                    onerror="this.remove()"
+                  />
+                </div>
+                <div>
+                  <div class="nm">Pradeep Kumaar</div>
+                  <div class="ds">C.E.O. - StanVentures</div>
+                </div>
+              </footer>
+            </article>
+          </div>
+        </div>
+        <div class="wrap"><p class="tst__n" aria-live="polite">01 / 08</p></div>
+      </section>
 
-<button class="mob-quote-btn quote-open-btn">Design A Quote</button>
+      <section class="sec sec--clear" data-pose="void" aria-labelledby="faq-h">
+        <div class="wrap" style="max-width: 1100px">
+          <p class="eyebrow" style="margin-bottom: 18px">FAQs</p>
+          <h2 class="display h-2" id="faq-h" style="margin-bottom: 10px">
+            Good questions
+          </h2>
+          <div class="faqg">
+            <h3 class="eyebrow" style="margin: 48px 0 8px">
+              UI/UX Design Company
+            </h3>
+            <div class="faq">
+              <details>
+                <summary>
+                  What are your areas of focus as a leading UI/UX design company
+                  in India?
+                </summary>
+                <p>
+                  We focus on end-to-end UI/UX design — from research and
+                  wireframes to high-fidelity interfaces and design systems —
+                  across web and mobile. Our work spans Fintech, Healthtech,
+                  Foodtech, Traveltech, Edtech, E-commerce, Real estate tech and
+                  AI-driven products.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  What separates Now Level Up from other top UI/UX design
+                  agencies?
+                </summary>
+                <p>
+                  We combine design craft with behavior science and
+                  neuromarketing insight, so every screen is built to look good
+                  and perform. Add to that transparent communication, a
+                  dedicated in-house team, and a process built around measurable
+                  business outcomes, not just aesthetics.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Does Now Level Up have experience working with large corporate
+                  organisations in UX/UI design?
+                </summary>
+                <p>
+                  Yes. We&#x27;ve partnered with established enterprises and
+                  high-growth companies across fintech, e-commerce and B2B SaaS,
+                  helping them scale complex products while keeping the
+                  experience simple for their end users.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Does Now Level Up work with startups in UX/UI design?
+                </summary>
+                <p>
+                  Absolutely. We work with early-stage founders on MVP design
+                  and rapid prototyping, and with growth-stage startups on
+                  scaling their product design as their user base expands.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Why should we onboard Now Level Up? What&#x27;s special about
+                  you?
+                </summary>
+                <p>
+                  We bring design, technology and marketing together under one
+                  roof, backed by a proven track record. That means fewer
+                  handoffs, faster turnarounds, and a team that&#x27;s invested
+                  in your product&#x27;s success, not just the deliverables.
+                </p>
+              </details>
+            </div>
+          </div>
+          <div class="faqg">
+            <h3 class="eyebrow" style="margin: 48px 0 8px">
+              UI/UX Design Process
+            </h3>
+            <div class="faq">
+              <details>
+                <summary>
+                  What does your UI/UX design process look like from start to
+                  finish?
+                </summary>
+                <p>
+                  We start with discovery and research, move into wireframes and
+                  information architecture, then design high-fidelity UI and
+                  interactive prototypes, and close with usability testing and
+                  handoff-ready assets for development.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  How long does a typical UI/UX design project take?
+                </summary>
+                <p>
+                  Timelines vary with scope, but most projects run 4-10 weeks
+                  from kickoff to final handoff. We&#x27;ll share a clear
+                  timeline once we understand your product and goals.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  How many rounds of revisions are included in your design
+                  process?
+                </summary>
+                <p>
+                  We build structured feedback rounds into every phase of the
+                  project, so revisions happen early and often rather than at
+                  the very end, keeping the process collaborative and on
+                  schedule.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Do you involve clients throughout the design process?
+                </summary>
+                <p>
+                  Yes, we treat you as part of the team. You&#x27;ll review work
+                  at every major milestone, from wireframes to final UI, so
+                  there are no surprises at handoff.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  What tools do you use for UI/UX design and prototyping?
+                </summary>
+                <p>
+                  We work with industry-standard tools like Figma for design and
+                  prototyping, along with research and collaboration tools
+                  suited to your project&#x27;s needs.
+                </p>
+              </details>
+            </div>
+          </div>
+          <div class="faqg">
+            <h3 class="eyebrow" style="margin: 48px 0 8px">
+              UI/UX Design Service
+            </h3>
+            <div class="faq">
+              <details>
+                <summary>
+                  What UI/UX design services does Now Level Up offer?
+                </summary>
+                <p>
+                  Our services span UI design, UX design, UX research, UX
+                  writing, design systems, animation, iconography and
+                  illustrations — everything needed to take a product from
+                  concept to a polished, ready-to-build interface.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Do you offer UX research and usability testing?
+                </summary>
+                <p>
+                  Yes, user research and usability testing are built into our
+                  process, helping us validate design decisions with real user
+                  feedback before development begins.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Can you help redesign an existing product, or only build from
+                  scratch?
+                </summary>
+                <p>
+                  Both. We regularly audit and redesign existing products to fix
+                  usability issues and modernise the experience, alongside
+                  designing new products from the ground up.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Do you provide design systems and style guides?
+                </summary>
+                <p>
+                  Yes, we build scalable design systems and UI guidelines so
+                  your product stays visually consistent as your team and
+                  feature set grow.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Do your design services include front-end development?
+                </summary>
+                <p>
+                  Yes, alongside design we offer UI and web development, so your
+                  interface can go from prototype to a fully built, functioning
+                  product with the same team.
+                </p>
+              </details>
+            </div>
+          </div>
+          <div class="faqg">
+            <h3 class="eyebrow" style="margin: 48px 0 8px">
+              UI/UX - Web &amp; Mobile
+            </h3>
+            <div class="faq">
+              <details>
+                <summary>
+                  Do you design for both web and mobile platforms?
+                </summary>
+                <p>
+                  Yes, we design websites, web apps and native mobile apps,
+                  tailoring each experience to how users actually interact with
+                  that platform.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  How is mobile app UI/UX design different from website design?
+                </summary>
+                <p>
+                  Mobile design accounts for smaller screens, touch
+                  interactions, and platform-specific navigation patterns, while
+                  web design has more room for complex layouts and needs to work
+                  across many screen sizes and browsers.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Do you design responsive websites that work across all
+                  devices?
+                </summary>
+                <p>
+                  Yes, every website we design is responsive by default, so it
+                  adapts cleanly across desktop, tablet and mobile screens.
+                </p>
+              </details>
+              <details>
+                <summary>Can you design for both iOS and Android apps?</summary>
+                <p>
+                  Yes, we design for both platforms, adapting the interface to
+                  each one&#x27;s conventions while keeping your brand
+                  experience consistent across devices.
+                </p>
+              </details>
+              <details>
+                <summary>
+                  Do you follow platform-specific design guidelines like
+                  Material Design and Apple HIG?
+                </summary>
+                <p>
+                  Yes, we design within Google&#x27;s Material Design and
+                  Apple&#x27;s Human Interface Guidelines where relevant, so
+                  your app feels native and intuitive on each platform.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
 
-<!-- Footer Starts -->
-<div class="seoContent"></div>
-<div class="deskFooter"></div>
-
-<!-- Footer Ends -->
-
-<!-- Quote Starts -->
-<div class="quote-pop-layer"></div>
-<div class="quotePopComponent"></div>
-<!-- Quote Ends -->
-
-<!-- <div class="themeModeLayer"></div> -->
-
-<!-- Dark Mode Starts -->
-<div class="dark-mode-layer"></div>
-<div class="darkModeComponent"></div>
-<!-- Dark Mode Ends -->
-
-<!-- starts -->
-
-
-<!-- end -->
-
-<!-- Standardized Scripts -->
-<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
-<script src="js/link/animation.gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/CSSRulePlugin.min.js"></script>
-<script src="js/link/swiper.min.js"></script>
-<script src="js/link/lottie.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
-<script src="js/common.js"></script>
-<!-- End Standardized Scripts -->
-<script crossorigin="anonymous" referrerpolicy="no-referrer" rel="preload dns-prefetch" src="js/home.js"></script>
-<script src="js/faq-logic.js"></script>
-<script>
-    (function () {
-        function setupHeroSwitch(heroSwitch) {
-            if (!heroSwitch || heroSwitch.dataset.switchReady === "1") {
-                return;
-            }
-
-            heroSwitch.dataset.switchReady = "1";
-
-            function scrollToNextSection() {
-                var heroSection = heroSwitch.closest(".home-banner");
-                if (!heroSection) {
-                    return;
-                }
-
-                var nextSection = heroSection.nextElementSibling;
-                if (nextSection) {
-                    var topOffset = 100;
-                    var targetY = nextSection.getBoundingClientRect().top + window.pageYOffset - topOffset;
-                    window.scrollTo({
-                        top: Math.max(0, targetY),
-                        behavior: "smooth"
-                    });
-                }
-            }
-
-            function setSwitchState(isOn) {
-                heroSwitch.setAttribute("aria-checked", isOn ? "true" : "false");
-                heroSwitch.classList.toggle("is-on", isOn);
-            }
-
-            function toggleSwitchState() {
-                var isOn = heroSwitch.getAttribute("aria-checked") === "true" || heroSwitch.classList.contains("is-on");
-                setSwitchState(!isOn);
-            }
-
-            setSwitchState(heroSwitch.getAttribute("aria-checked") === "true");
-
-            heroSwitch.addEventListener("click", function (e) {
-                e.preventDefault();
-                toggleSwitchState();
-                scrollToNextSection();
-            });
-
-            heroSwitch.addEventListener("keydown", function (e) {
-                if (e.key === " " || e.key === "Enter") {
-                    e.preventDefault();
-                    toggleSwitchState();
-                    scrollToNextSection();
-                }
-            });
-        }
-
-        function initHeroSwitch() {
-            var heroSwitches = document.querySelectorAll(".hero-switch-toggle");
-            if (!heroSwitches.length) {
-                return;
-            }
-
-            heroSwitches.forEach(function (heroSwitch) {
-                setupHeroSwitch(heroSwitch);
-            });
-        }
-
-        function initAutoQuotePopup() {
-            if (document.body && document.body.dataset.autoQuoteReady === "1") {
-                return;
-            }
-            if (document.body) {
-                document.body.dataset.autoQuoteReady = "1";
-            }
-
-            var quoteOpened = false;
-            var maxAttempts = 20;
-            var attempts = 0;
-
-            document.addEventListener("click", function (e) {
-                if (e.target && e.target.closest(".quote-open-btn")) {
-                    quoteOpened = true;
-                }
-            }, true);
-
-            function openQuoteWhenReady() {
-                if (quoteOpened) {
-                    return;
-                }
-
-                var quotePopup = document.querySelector(".quote-pop-container");
-                var quoteTrigger = document.querySelector(".hero-cta.quote-open-btn") || document.querySelector(".quote-open-btn");
-
-                if (quotePopup && quoteTrigger && typeof quoteTrigger.click === "function") {
-                    quoteTrigger.click();
-                    quoteOpened = true;
-                    return;
-                }
-
-                attempts += 1;
-                if (attempts < maxAttempts) {
-                    window.setTimeout(openQuoteWhenReady, 500);
-                }
-            }
-
-            window.setTimeout(openQuoteWhenReady, 5000);
-        }
-
-        if (document.readyState === "loading") {
-            document.addEventListener("DOMContentLoaded", function () {
-                initHeroSwitch();
-                initAutoQuotePopup();
-            });
-        } else {
-            initHeroSwitch();
-            initAutoQuotePopup();
-        }
-    })();
-</script>
-</body>
-
+      <section class="cta" data-pose="cta" aria-labelledby="cta-h">
+        <div>
+          <p
+            class="eyebrow"
+            style="justify-content: center; margin-bottom: 30px"
+          >
+            Start a project
+          </p>
+          <h2 class="display" id="cta-h">
+            Ready to<br /><span class="o">level up?</span>
+          </h2>
+          <p>Let’s create a measurable impact on your business.</p>
+          <div class="cta__act">
+            <button type="button" class="btn" data-quote data-magnetic>
+              <span>Get a Quote</span
+              ><svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="square"
+                aria-hidden="true"
+              >
+                <path d="M7 17 17 7M8 7h9v9" />
+              </svg></button
+            ><a class="btn btn--ghost" href="/contact-us.html"
+              ><span>Let’s talk</span></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="ftr" role="contentinfo">
+      <div class="ftr__g">
+        <div class="ftr__brand">
+          <a class="logo" href="/"
+            ><img
+              src="/assets/img/nlu-mark-96.webp"
+              width="40"
+              height="40"
+              alt=""
+            /><span style="display: inline">Now Level Up</span></a
+          >
+          <p>Build. Launch. Grow. Level Up.</p>
+          <div class="soc">
+            <a
+              href="https://www.facebook.com/leo9studio"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook"
+              ><img
+                src="/img/soc1.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy" /></a
+            ><a
+              href="https://www.linkedin.com/company/leo9-design/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              ><img
+                src="/img/soc2.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy" /></a
+            ><a
+              href="https://www.instagram.com/leo9.design/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+              ><img
+                src="/img/soc3.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy" /></a
+            ><a
+              href="https://www.dribbble.com/Leo9"
+              target="_blank"
+              rel="noopener"
+              aria-label="Dribbble"
+              ><img
+                src="/img/soc4.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy" /></a
+            ><a
+              href="https://x.com/leo9_design"
+              target="_blank"
+              rel="noopener"
+              aria-label="X"
+              ><img
+                src="/img/soc5.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy"
+            /></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/design/">Design</a></li>
+            <li><a href="/marketing/">Neuromarketing</a></li>
+            <li>
+              <a href="/marketing/digital-marketing/">Digital Marketing</a>
+            </li>
+            <li><a href="/ecommerce/">E-commerce</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="/about-us.html">About Us</a></li>
+            <li><a href="/clients.html">Clients</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/our-work/">Work</a></li>
+            <li><a href="/contact-us.html">Reach Us</a></li>
+            <li><a href="/sitemap/">Site Map</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <address>
+            A-201, Legend Residency, Somajiguda,<br />Hyderabad, Telangana
+            500082.<br /><a href="mailto:nowlevelup00@gmail.com"
+              >nowlevelup00@gmail.com</a
+            ><br /><a href="tel:+919701602493">IND: +91 97016 02493</a>
+          </address>
+        </div>
+      </div>
+      <div class="ftr__big" aria-hidden="true">Now Level Up</div>
+      <div class="ftr__legal">
+        <span>© Now Level Up. All rights reserved 2026</span>
+        <ul>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms-of-use/">Terms of Use</a></li>
+          <li><a href="/refund-policy/">Refund Policy</a></li>
+          <li><a href="/copyrights-policy/">Copyrights Policy</a></li>
+        </ul>
+      </div>
+    </footer>
+    <dialog class="qd" aria-label="Request a quote">
+      <div class="qd__shell">
+        <div class="qd__card">
+          <button type="button" class="qd__x" aria-label="Close">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 5l14 14M19 5L5 19" />
+            </svg>
+          </button>
+          <div class="qd__prog" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <form novalidate>
+            <section class="qd__step">
+              <h2>What services would you like to opt?</h2>
+              <div class="opts">
+                <label class="opt"
+                  ><input type="checkbox" name="svc" value="UI-UX" /><span
+                    >UI-UX</span
+                  ></label
+                ><label class="opt"
+                  ><input type="checkbox" name="svc" value="Branding" /><span
+                    >Branding</span
+                  ></label
+                ><label class="opt"
+                  ><input type="checkbox" name="svc" value="Development" /><span
+                    >Development</span
+                  ></label
+                ><label class="opt"
+                  ><input type="checkbox" name="svc" value="Marketing" /><span
+                    >Marketing</span
+                  ></label
+                ><label class="opt"
+                  ><input
+                    type="checkbox"
+                    name="svc"
+                    value="All Services"
+                  /><span>All Services</span></label
+                >
+              </div>
+              <p
+                class="svc-err"
+                hidden
+                style="color: #ff8d82; margin-top: 12px"
+              >
+                Please select at least one service.
+              </p>
+              <div class="qd__nav">
+                <span></span
+                ><button type="button" class="btn" data-next="svc">
+                  <span>Continue</span
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="square"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </section>
+            <section class="qd__step">
+              <h2>How do you want to work?</h2>
+              <div class="opts">
+                <label class="opt"
+                  ><input type="radio" name="work" value="Project" /><span
+                    >Project</span
+                  ></label
+                ><label class="opt"
+                  ><input type="radio" name="work" value="Retainer" /><span
+                    >Retainer</span
+                  ></label
+                ><label class="opt"
+                  ><input type="radio" name="work" value="Hourly" /><span
+                    >Hourly</span
+                  ></label
+                >
+              </div>
+            </section>
+            <section class="qd__step">
+              <h2>Project description</h2>
+              <div class="fld">
+                <label for="qDesc" class="sr-only">Project description</label
+                ><textarea
+                  id="qDesc"
+                  rows="5"
+                  placeholder="Tell us a little about what you’re building"
+                ></textarea>
+              </div>
+              <div class="qd__nav">
+                <span></span
+                ><button type="button" class="btn" data-next="desc">
+                  <span>Continue</span
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="square"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </section>
+            <section class="qd__step">
+              <h2>What is your budget? (in INR)</h2>
+              <div class="opts">
+                <label class="opt"
+                  ><input
+                    type="radio"
+                    name="budget"
+                    value="₹27,000 - ₹35,000"
+                  /><span>₹27,000 - ₹35,000</span></label
+                ><label class="opt"
+                  ><input
+                    type="radio"
+                    name="budget"
+                    value="₹36,000 - ₹50,000"
+                  /><span>₹36,000 - ₹50,000</span></label
+                ><label class="opt"
+                  ><input
+                    type="radio"
+                    name="budget"
+                    value="Above ₹55,000"
+                  /><span>Above ₹55,000</span></label
+                >
+              </div>
+            </section>
+            <section class="qd__step">
+              <h2>Hi! Tell us who you are</h2>
+              <div class="fld2">
+                <div class="fld" data-req>
+                  <label for="qName">Hi! I am</label
+                  ><input
+                    id="qName"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="eg. Andy"
+                  /><span class="err">Please fill out this field</span>
+                </div>
+                <div class="fld" data-req>
+                  <label for="qEmail">Reach me at</label
+                  ><input
+                    id="qEmail"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="eg. hello@gmail.com"
+                  /><span class="err">Please fill a valid email id</span>
+                </div>
+              </div>
+              <div class="fld2">
+                <div class="fld" data-req>
+                  <label for="qCountry">Country Name</label
+                  ><input
+                    id="qCountry"
+                    type="text"
+                    list="qCountries"
+                    autocomplete="country-name"
+                    placeholder="eg. India"
+                  /><datalist id="qCountries"></datalist
+                  ><span class="err">Please fill a valid country name</span>
+                </div>
+                <div class="fld">
+                  <label for="qMobile"
+                    >Mobile No.
+                    <span class="cc" style="color: #fff">+91</span></label
+                  ><input
+                    id="qMobile"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel-national"
+                    placeholder="98765 43210"
+                  />
+                </div>
+              </div>
+              <div class="qd__nav">
+                <span></span
+                ><button type="submit" class="btn">
+                  <span>Send</span
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="square"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" />
+                  </svg>
+                </button>
+              </div>
+              <p class="qd__note">
+                Sending opens WhatsApp with your details pre-filled, as on our
+                previous site.
+              </p>
+              <p class="qd__status" role="status" aria-live="polite"></p>
+            </section>
+            <div class="qd__nav" style="margin-top: 8px">
+              <button
+                type="button"
+                class="link-u"
+                data-back
+                style="visibility: hidden"
+              >
+                ← Back
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </dialog>
+    <script type="module" src="/assets/js/main.js"></script>
+  </body>
 </html>

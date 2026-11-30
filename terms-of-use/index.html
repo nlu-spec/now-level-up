@@ -1,216 +1,797 @@
-<!DOCTYPE html>
-<html lang="en" data-theme="light">
-    <head>
-        <meta charset="UTF-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-        <meta http-equiv="X-UA-Compatible" content="ie=edge" />
-        <title> Now Level Up | Terms of use </title>
-        <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
-        <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
-        <link rel="icon" type="image/png" sizes="194x194" href="../favicon-194x194.png" />
-        <link rel="icon" type="image/png" sizes="192x192" href="../android-chrome-192x192.png" />
-        <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png" />
-        <link rel="manifest" href="../site.webmanifest" />
-        <link rel="mask-icon" href="../safari-pinned-tab.svg" color="#ffffff" />
-        <link rel="shortcut icon" href="../favicon.ico" />
-        <meta name="msapplication-TileColor" content="#ffffff" />
-        <meta name="msapplication-TileImage" content="./mstile-144x144.png" />
-        <meta name="theme-color" content="#ffffff" />
+<!doctype html>
+<html lang="en" class="no-js" data-theme="dark">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Now Level Up | Terms of use</title>
+    <meta name="description" content="Terms of Use" />
 
-        <!-- Search Engine-->
-        <meta content="Now Level Up | Terms of use" />
-        <meta name="twitter:title" content="Now Level Up | Terms of use" />
-        <meta property="og:title" content="Now Level Up | Terms of use" />
+    <link rel="canonical" href="https://nowlevelup.in/terms-of-use/" />
+    <meta name="theme-color" content="#09090b" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Now Level Up" />
+    <meta property="og:title" content="Now Level Up | Terms of use" />
+    <meta property="og:description" content="Terms of Use" />
+    <meta property="og:url" content="https://nowlevelup.in/terms-of-use/" />
+    <meta
+      property="og:image"
+      content="https://nowlevelup.in/android-chrome-192x192.png"
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Now Level Up | Terms of use" />
+    <meta name="twitter:description" content="Terms of Use" />
+    <link rel="icon" type="image/svg+xml" href="/now-level-up.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/fevicon-logo.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/fevicon-logo.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#ff4433" />
+    <link rel="shortcut icon" href="/fevicon-logo" />
+    <link
+      rel="preload"
+      href="/fonts/satoshi/Satoshi-Black.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/fonts/inter/inter-latin-400-normal.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script>
+      (function (d) {
+        var c = d.documentElement;
+        c.className = c.className.replace("no-js", "js");
+        try {
+          if (matchMedia("(prefers-reduced-motion: reduce)").matches)
+            c.classList.add("rm");
+          if (sessionStorage.getItem("nlu-seen")) c.classList.add("seen");
+        } catch (e) {}
+        setTimeout(function () {
+          if (!window.__nlu) c.classList.add("js-failed");
+        }, 6000);
+      })(document);
+    </script>
+    <link rel="stylesheet" href="/assets/css/nlu.css" />
+  </head>
+  <body data-page="inner">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="hdr" role="banner">
+      <div class="wrap hdr__in" style="max-width: none">
+        <a class="logo" href="/" aria-label="Now Level Up — home"
+          ><img
+            src="/assets/img/nlu-mark-96.webp"
+            width="40"
+            height="40"
+            alt=""
+          /><span>Now Level Up</span></a
+        >
+        <nav aria-label="Primary">
+          <ul class="nav">
+            <li><a href="/our-work/">Work</a></li>
+            <li>
+              <button
+                class="nav__t"
+                type="button"
+                data-mega
+                aria-expanded="false"
+                aria-controls="mega"
+              >
+                Services
+                <svg viewBox="0 0 10 10" aria-hidden="true">
+                  <path
+                    d="M1 3l4 4 4-4"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.6"
+                  />
+                </svg>
+              </button>
+            </li>
+            <li><a href="/clients.html">Clients</a></li>
+            <li><a href="/about-us.html">About</a></li>
+            <li><a href="/contact-us.html">Contact</a></li>
+          </ul>
+        </nav>
+        <div style="display: flex; align-items: center; gap: 12px">
+          <button type="button" class="btn hdr__cta" data-quote data-magnetic>
+            <span>Get a Quote</span
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="square"
+              aria-hidden="true"
+            >
+              <path d="M7 17 17 7M8 7h9v9" />
+            </svg>
+          </button>
+          <button
+            class="burger"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+            aria-controls="mnav"
+          >
+            <i></i><i></i>
+          </button>
+        </div>
+      </div>
+    </header>
+    <div class="mega" id="mega" role="region" aria-label="Services">
+      <div class="mega__in">
+        <div class="mega__col">
+          <h3><a href="/design/">Design.</a></h3>
+          <p>Handcraft the user experience.</p>
+          <ul>
+            <li><a href="/design/ui-design-services.html">UI Design</a></li>
+            <li>
+              <a href="/design/ui-development-services.html">UI Development</a>
+            </li>
+            <li><a href="/design/ui-guideline.html">UI Guidelines</a></li>
+            <li>
+              <a href="/design/website-design-system.html">Design System</a>
+            </li>
+            <li><a href="/design/ux-design-services.html">UX Design</a></li>
+            <li><a href="/design/ux-research.html">User Research</a></li>
+            <li><a href="/design/ux-consultancy.html">UX Consultancy</a></li>
+            <li><a href="/design/ux-writing.html">UX Writing</a></li>
+            <li><a href="/design/ux-animation-services.html">Animations</a></li>
+            <li><a href="/design/iconography-services.html">Iconography</a></li>
+            <li>
+              <a href="/design/illustrations-services.html">Illustrations</a>
+            </li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <h3><a href="/marketing/">Marketing.</a></h3>
+          <p>Creative strategies for brands.</p>
+          <ul>
+            <li><a href="/marketing/seo-services.html">SEO</a></li>
+            <li>
+              <a href="/marketing/email-marketing.html">Email Marketing</a>
+            </li>
+            <li>
+              <a href="/marketing/digital-branding-services.html"
+                >Digital Branding</a
+              >
+            </li>
+            <li><a href="/marketing/ppc-campaign.html">PPC Campaign</a></li>
+            <li>
+              <a href="/marketing/answer-engine-optimisation.html">AEO</a>
+            </li>
+            <li>
+              <a href="/marketing/graphic-designing.html">Graphic Design</a>
+            </li>
+            <li>
+              <a href="/marketing/content-marketing.html">Content Marketing</a>
+            </li>
+            <li>
+              <a href="/marketing/ai-content-services.html"
+                >AI Content Creation</a
+              >
+            </li>
+            <li>
+              <a href="/marketing/social-media-marketing-services.html"
+                >Social Media Marketing</a
+              >
+            </li>
+            <li>
+              <a href="/marketing/app-store-optimization.html"
+                >App Store Optimization</a
+              >
+            </li>
+            <li>
+              <a href="/marketing/content-writing-services.html"
+                >Content Writing</a
+              >
+            </li>
+            <li>
+              <a href="/marketing/video-marketing-services.html"
+                >Video Marketing</a
+              >
+            </li>
+            <li><a href="/marketing/branding-services.html">Branding</a></li>
+          </ul>
+        </div>
+        <div class="mega__col">
+          <h3><a href="/ecommerce/">E-commerce.</a></h3>
+          <p>Launch &amp; grow on marketplaces.</p>
+          <ul>
+            <li><a href="/ecommerce/">Marketplace Services</a></li>
+            <li><a href="/ecommerce/">eCommerce Website Creation</a></li>
+            <li><a href="/ecommerce/">Portfolio Management</a></li>
+            <li><a href="/ecommerce/">Marketing &amp; Promotions</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div
+      class="mnav"
+      id="mnav"
+      aria-hidden="true"
+      role="dialog"
+      aria-label="Menu"
+    >
+      <ul class="mnav__list">
+        <li class="ml">
+          <span class="mi"><a href="/our-work/">Work</a></span>
+        </li>
+        <li class="ml">
+          <span class="mi"
+            ><button type="button" data-sub aria-expanded="false">
+              Services
+            </button>
+            <div class="mnav__sub">
+              <div>
+                <h4><a href="/design/">Design</a></h4>
+                <a href="/design/ui-design-services.html">UI Design</a
+                ><a href="/design/ui-development-services.html"
+                  >UI Development</a
+                ><a href="/design/ui-guideline.html">UI Guidelines</a
+                ><a href="/design/website-design-system.html">Design System</a
+                ><a href="/design/ux-design-services.html">UX Design</a
+                ><a href="/design/ux-research.html">User Research</a
+                ><a href="/design/ux-consultancy.html">UX Consultancy</a
+                ><a href="/design/ux-writing.html">UX Writing</a
+                ><a href="/design/ux-animation-services.html">Animations</a
+                ><a href="/design/iconography-services.html">Iconography</a
+                ><a href="/design/illustrations-services.html">Illustrations</a>
+                <h4><a href="/marketing/">Marketing</a></h4>
+                <a href="/marketing/seo-services.html">SEO</a
+                ><a href="/marketing/email-marketing.html">Email Marketing</a
+                ><a href="/marketing/digital-branding-services.html"
+                  >Digital Branding</a
+                ><a href="/marketing/ppc-campaign.html">PPC Campaign</a
+                ><a href="/marketing/answer-engine-optimisation.html">AEO</a
+                ><a href="/marketing/graphic-designing.html">Graphic Design</a
+                ><a href="/marketing/content-marketing.html"
+                  >Content Marketing</a
+                ><a href="/marketing/ai-content-services.html"
+                  >AI Content Creation</a
+                ><a href="/marketing/social-media-marketing-services.html"
+                  >Social Media Marketing</a
+                ><a href="/marketing/app-store-optimization.html"
+                  >App Store Optimization</a
+                ><a href="/marketing/content-writing-services.html"
+                  >Content Writing</a
+                ><a href="/marketing/video-marketing-services.html"
+                  >Video Marketing</a
+                ><a href="/marketing/branding-services.html">Branding</a>
+                <h4><a href="/ecommerce/">E-commerce</a></h4>
+                <a href="/ecommerce/">Marketplace &amp; growth</a>
+              </div>
+            </div></span
+          >
+        </li>
+        <li class="ml">
+          <span class="mi"><a href="/clients.html">Clients</a></span>
+        </li>
+        <li class="ml">
+          <span class="mi"><a href="/about-us.html">About</a></span>
+        </li>
+        <li class="ml">
+          <span class="mi"><a href="/contact-us.html">Contact</a></span>
+        </li>
+      </ul>
+      <div class="mnav__foot">
+        <a href="mailto:nowlevelup00@gmail.com">nowlevelup00@gmail.com</a
+        ><a href="tel:+919701602493">IND: +91 97016 02493</a>
+        <button type="button" class="btn" data-quote>
+          <span>Get a Quote</span
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="square"
+            aria-hidden="true"
+          >
+            <path d="M7 17 17 7M8 7h9v9" />
+          </svg>
+        </button>
+      </div>
+    </div>
+    <div class="pt" aria-hidden="true">
+      <img src="/assets/img/nlu-mark-192.webp" width="64" height="64" alt="" />
+    </div>
+    <div class="cur" aria-hidden="true">
+      <div class="cur__ring"><span></span></div>
+      <div class="cur__dot"></div>
+    </div>
+    <div class="noise" aria-hidden="true"></div>
+    <div class="stage" aria-hidden="true"></div>
+    <div class="stage-fallback" aria-hidden="true">
+      <img
+        src="/assets/img/nlu-mark-192.webp"
+        width="192"
+        height="192"
+        alt=""
+      />
+    </div>
+    <main id="main" tabindex="-1">
+      <div class="sec--ink" style="position: relative; z-index: 1">
+        <header class="ph ph--short" data-pose="inner">
+          <ol class="crumbs" data-in>
+            <li><a href="/">Home</a></li>
+            <li aria-current="page">Terms of Use</li>
+          </ol>
+          <h1 class="display" style="visibility: hidden">Terms of Use</h1>
+        </header>
+        <div class="wrap">
+          <div class="prose" style="padding-block: var(--s5) var(--s7)">
+            <body style="opacity: 1; padding: 1rem">
+              <h2><b>DISCLAIMER</b></h2>
+              <p>Last updated: 2021-05-03</p>
+              <p><b>WEBSITE DISCLAIMER</b></p>
+              <p>
+                The information provided by <b>Now Level Up</b> ("Company",
+                "we", "our", "us") on
+                <b><a href="../index.html">nowlevelup.in</a></b>
+                (the "Site") is for general informational purposes only. All
+                information on the Site is provided in good faith, however we
+                make no representation or warranty of any kind, express or
+                implied, regarding the accuracy, adequacy, validity,
+                reliability, availability, or completeness of any information on
+                the Site.
+              </p>
+              <p>
+                UNDER NO CIRCUMSTANCE SHALL WE HAVE ANY LIABILITY TO YOU FOR ANY
+                LOSS OR DAMAGE OF ANY KIND INCURRED AS A RESULT OF THE USE OF
+                THE SITE OR RELIANCE ON ANY INFORMATION PROVIDED ON THE SITE.
+                YOUR USE OF THE SITE AND YOUR RELIANCE ON ANY INFORMATION ON THE
+                SITE IS SOLELY AT YOUR OWN RISK.
+              </p>
+              <p><b>EXTERNAL LINKS DISCLAIMER</b></p>
+              <p>
+                The Site may contain (or you may be sent through the Site) links
+                to other websites or content belonging to or originating from
+                third parties or links to websites and features. Such external
+                links are not investigated, monitored, or checked for accuracy,
+                adequacy, validity, reliability, availability or completeness by
+                us.
+              </p>
+              <p>
+                WE DO NOT WARRANT, ENDORSE, GUARANTEE, OR ASSUME RESPONSIBILITY
+                FOR THE ACCURACY OR RELIABILITY OF ANY INFORMATION OFFERED BY
+                THIRD-PARTY WEBSITES LINKED THROUGH THE SITE OR ANY WEBSITE OR
+                FEATURE LINKED IN ANY BANNER OR OTHER ADVERTISING. WE WILL NOT
+                BE A PARTY TO OR IN ANY WAY BE RESPONSIBLE FOR MONITORING ANY
+                TRANSACTION BETWEEN YOU AND THIRD-PARTY PROVIDERS OF PRODUCTS OR
+                SERVICES.
+              </p>
+              <p><b>AFFILIATES DISCLAIMER</b></p>
+              <p>
+                The Site may contain links to affiliate websites, and we may
+                receive an affiliate commission for any purchases or actions
+                made by you on the affiliate websites using such links.
+              </p>
+              <p><b>TESTIMONIALS DISCLAIMER</b></p>
+              <p>
+                The Site may contain testimonials by users of our products
+                and/or services. These testimonials reflect the real-life
+                experiences and opinions of such users. However, the experiences
+                are personal to those particular users, and may not necessarily
+                be representative of all users of our products and/or services.
+                We do not claim, and you should not assume that all users will
+                have the same experiences.
+              </p>
+              <p>YOUR INDIVIDUAL RESULTS MAY VARY.</p>
+              <p>
+                The testimonials on the Site are submitted in various forms such
+                as text, audio and/or video, and are reviewed by us before being
+                posted. They appear on the Site verbatim as given by the users,
+                except for the correction of grammar or typing errors. Some
+                testimonials may have been shortened for the sake of brevity,
+                where the full testimonial contained extraneous information not
+                relevant to the general public.
+              </p>
+              <p>
+                The views and opinions contained in the testimonials belong
+                solely to the individual user and do not reflect our views and
+                opinions.
+              </p>
+              <p><b>ERRORS AND OMISSIONS DISCLAIMER</b></p>
+              <p>
+                While we have made every attempt to ensure that the information
+                contained in this site has been obtained from reliable sources,
+                Now Level Up is not responsible for any errors or omissions or
+                for the results obtained from the use of this information. All
+                information in this site is provided "as is", with no guarantee
+                of completeness, accuracy, timeliness or of the results obtained
+                from the use of this information, and without warranty of any
+                kind, express or implied, including, but not limited to
+                warranties of performance, merchantability, and fitness for a
+                particular purpose.
+              </p>
+              <p>
+                In no event will Now Level Up, its related partnerships or
+                corporations, or the partners, agents or employees thereof be
+                liable to you or anyone else for any decision made or action
+                taken in reliance on the information in this Site or for any
+                consequential, special or similar damages, even if advised of
+                the possibility of such damages.
+              </p>
+              <p><b>GUEST CONTRIBUTORS DISCLAIMER</b></p>
+              <p>
+                This Site may include content from guest contributors and any
+                views or opinions expressed in such posts are personal and do
+                not represent those of Now Level Up or any of its staff or
+                affiliates unless explicitly stated.
+              </p>
+              <p><b>LOGOS AND TRADEMARKS DISCLAIMER</b></p>
+              <p>
+                All logos and trademarks of third parties referenced on
+                <a href="../index.html">nowlevelup.in</a> are the trademarks and
+                logos of their respective owners. Any inclusion of such
+                trademarks or logos does not imply or constitute any approval,
+                endorsement or sponsorship of Now Level Up by such owners.
+              </p>
+              <p><b>CONTACT US</b></p>
+              <p>
+                Should you have any feedback, comments, requests for technical
+                support or other inquiries, please contact us by email:
+                <b
+                  ><a href="mailto:info@Now Level Up.com"
+                    >nowlevelup00@gmail.com</a
+                  ></b
+                >.
+              </p>
+              <!-- OSANO -->
+              <!-- OSANO -->
+              <!-- Google Tag Manager -->
+              <noscript><iframe></iframe></noscript>
+              <!-- Google Tag Manager END -->
+              <!-- Standardized Scripts -->
 
-        <!-- <meta name="description" content="Now Level Up is one of the leading UI UX design agency. We specialize in Digital Marketing, Website & App Development using Behavioural science and Neuromarketing." />
-        <meta content="Now Level Up is one of the leading UI UX design agency. We specialize in Digital Marketing, Website & App Development using Behavioural science and Neuromarketing." />
-        <meta name="twitter:description" content="Now Level Up is one of the leading UI UX design agency. We specialize in Digital Marketing, Website & App Development using Behavioural science and Neuromarketing." />
-        <meta property="og:description" content="Now Level Up is one of the leading UI UX design agency. We specialize in Digital Marketing, Website & App Development using Behavioural science and Neuromarketing." /> -->
-
-        <meta
-            name="keywords"
-            content="ui, ux, design, cx, designer, ux design, ui ux, user experience, ui design, user interface, ui ux design, user experience design, user interface design, website develop, ui/ux agency, ui ux design agency India, ux studio, ui studio, uxui mumbai, ux bangalore, ux ui company, UX consultant, ui ux agency, ux ui design agency India, ui design company, ux design consultancy, ui company, ux design company, ui ux design firm, ui design agency, user interface design company, ui ux company, ux consultant, ui ux design agency, ui design firm, best ui/ux design companies in india, ui studio, ux research companies India, ux research agency"
-        />
-
-        <meta name="image" content="https://Now Level Up.com/android-chrome-256x256.png?auto=format&h=256" />
-        <meta content="https://Now Level Up.com/android-chrome-256x256.png?auto=format&h=256" />
-        <meta name="twitter:image" content="https://nowlevelup.com/android-chrome-256x256.png?auto=format&h=256" />
-        <meta name="twitter:image:src" content="https://nowlevelup.com/android-chrome-256x256.png?auto=format&h=256" />
-        <meta property="og:image" content="https://nowlevelup.com/android-chrome-256x256.png?auto=format&h=256" />
-        <meta property="og:image:width" content="256" />
-        <meta property="og:image:height" content="256" />
-        <link rel="image_src" href="../android-chrome-256x256.png%3Fauto=format&amp;h=256" />
-
-        <link rel="canonical" href="index.html" />
-        <meta property="og:url" content="https://nowlevelup.com/terms-of-use/" />
-
-        <meta property="og:site_name" content="Now Level Up" />
-        <meta property="og:type" content="website" />
-        <meta property="og:updated_time" content="1440432930" />
-        <meta name="twitter:card" content="summary" />
-
-        <meta name="msvalidate.01" content="463D5CA035074F9E47EFB7C54A6EA3F0" />
-
-        <meta name="p:domain_verify" content="3809f0309cda375b9f7edc4f25862735" />
-
-        <link rel="stylesheet preload" as="style" async href="../css/leo9font.css" />
-        <!-- <link rel="stylesheet preload preconnect" async href="css/main.css"> -->
-        <link rel="stylesheet preload preconnect" async as="style" title="Basic styles" type="text/css" href="https://leo9design.blr1.cdn.digitaloceanspaces.com/css/main.css" />
-        
-    </head>
-
-    <body style="opacity: 1; padding: 1rem">
-        <h2 style="text-align: center"><b>DISCLAIMER</b></h2>
-        <p>Last updated: 2021-05-03</p>
-        <p><b>WEBSITE DISCLAIMER</b></p>
-        <p>
-            The information provided by <b>Now Level Up</b> ("Company", "we", "our", "us") on
-            <b><a href="../index.html" target="_blank">nowlevelup.com</a></b>
-            (the "Site") is for general informational purposes only. All information on the Site is provided in good faith, however we make no representation or warranty of any kind, express or implied, regarding the accuracy, adequacy, validity, reliability, availability, or completeness of any information on the Site.
-        </p>
-        <p> UNDER NO CIRCUMSTANCE SHALL WE HAVE ANY LIABILITY TO YOU FOR ANY LOSS OR DAMAGE OF ANY KIND INCURRED AS A RESULT OF THE USE OF THE SITE OR RELIANCE ON ANY INFORMATION PROVIDED ON THE SITE. YOUR USE OF THE SITE AND YOUR RELIANCE ON ANY INFORMATION ON THE SITE IS SOLELY AT YOUR OWN RISK. </p>
-        <p><b>EXTERNAL LINKS DISCLAIMER</b></p>
-        <p> The Site may contain (or you may be sent through the Site) links to other websites or content belonging to or originating from third parties or links to websites and features. Such external links are not investigated, monitored, or checked for accuracy, adequacy, validity, reliability, availability or completeness by us. </p>
-        <p> WE DO NOT WARRANT, ENDORSE, GUARANTEE, OR ASSUME RESPONSIBILITY FOR THE ACCURACY OR RELIABILITY OF ANY INFORMATION OFFERED BY THIRD-PARTY WEBSITES LINKED THROUGH THE SITE OR ANY WEBSITE OR FEATURE LINKED IN ANY BANNER OR OTHER ADVERTISING. WE WILL NOT BE A PARTY TO OR IN ANY WAY BE RESPONSIBLE FOR MONITORING ANY TRANSACTION BETWEEN YOU AND THIRD-PARTY PROVIDERS OF PRODUCTS OR SERVICES. </p>
-
-        <p><b>AFFILIATES DISCLAIMER</b></p>
-        <p> The Site may contain links to affiliate websites, and we may receive an affiliate commission for any purchases or actions made by you on the affiliate websites using such links. </p>
-        <p><b>TESTIMONIALS DISCLAIMER</b></p>
-        <p> The Site may contain testimonials by users of our products and/or services. These testimonials reflect the real-life experiences and opinions of such users. However, the experiences are personal to those particular users, and may not necessarily be representative of all users of our products and/or services. We do not claim, and you should not assume that all users will have the same experiences. </p>
-        <p>YOUR INDIVIDUAL RESULTS MAY VARY.</p>
-        <p> The testimonials on the Site are submitted in various forms such as text, audio and/or video, and are reviewed by us before being posted. They appear on the Site verbatim as given by the users, except for the correction of grammar or typing errors. Some testimonials may have been shortened for the sake of brevity, where the full testimonial contained extraneous information not relevant to the general public. </p>
-        <p> The views and opinions contained in the testimonials belong solely to the individual user and do not reflect our views and opinions. </p>
-        <p><b>ERRORS AND OMISSIONS DISCLAIMER</b></p>
-        <p>
-            While we have made every attempt to ensure that the information contained in this site has been obtained from reliable sources, Now Level Up is not responsible for any errors or omissions or for the results obtained from the use of this information. All information in this site is provided "as is", with no guarantee of completeness, accuracy, timeliness or of the results obtained from the use of this information, and without warranty of any kind, express or implied, including, but not
-            limited to warranties of performance, merchantability, and fitness for a particular purpose.
-        </p>
-        <p> In no event will Now Level Up, its related partnerships or corporations, or the partners, agents or employees thereof be liable to you or anyone else for any decision made or action taken in reliance on the information in this Site or for any consequential, special or similar damages, even if advised of the possibility of such damages. </p>
-        <p><b>GUEST CONTRIBUTORS DISCLAIMER</b></p>
-        <p> This Site may include content from guest contributors and any views or opinions expressed in such posts are personal and do not represent those of Now Level Up or any of its staff or affiliates unless explicitly stated. </p>
-        <p><b>LOGOS AND TRADEMARKS DISCLAIMER</b></p>
-        <p>
-            All logos and trademarks of third parties referenced on
-            <a href="../index.html" target="_blank">nowlevelup.com</a> are the trademarks and logos of their respective owners. Any inclusion of such trademarks or logos does not imply or constitute any approval, endorsement or sponsorship of Now Level Up by such owners.
-        </p>
-        <p><b>CONTACT US</b></p>
-        <p>
-            Should you have any feedback, comments, requests for technical support or other inquiries, please contact us by email:
-            <b><a href="mailto:info@Now Level Up.com" target="_blank">info@nowlevelup.com</a></b
-            >.
-        </p>
-
-        <!-- OSANO -->
-        
-        
-        <!-- OSANO -->
-
-        <!-- Google Tag Manager -->
-        <noscript async><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5ZR8XNR" height="0" width="0" style="display: none; visibility: hidden"></iframe></noscript>
-        
-        
-        <!-- Google Tag Manager END -->
-    
-    <!-- Standardized Scripts -->
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.0/dist/js/bootstrap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollMagic/2.0.8/ScrollMagic.min.js"></script>
-    <script src="../js/link/animation.gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.6.1/CSSRulePlugin.min.js"></script>
-    <script src="../js/link/swiper.min.js"></script>
-    <script src="../js/link/lottie.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
-    <script src="../js/common.js"></script>
-    <!-- End Standardized Scripts -->
-<script type="application/ld+json">
-            {
-                "@context": "http://schema.org",
-                "@type": "Organization",
-                "name": "Now Level Up",
-                "legalName": "Now Level Up",
-                "url": "https://nowlevelup.com/",
-                "logo": "https://nowlevelup.com/img/logo-light.svg",
-                "foundingDate": "2012",
-                "founders": [{
-                        "@type": "Person",
-                        "name": "Jugal Shah"
-                    },
-                    {
-                        "@type": "Person",
-                        "name": "Jugal Shah"
-                    }
-                ],
-
-                "address": [
-
-                    {
-                        "@type": "PostalAddress",
-                        "addressLocality": "Lake Hiawatha",
-                        "addressRegion": "NJ",
-                        "postalCode": "07034",
-                        "streetAddress": "16 Madison Ave, Lake Hiawatha, NJ 07034, United States"
-                    }
-                ]
-            }
-            "contactPoint": {
-                "@type": "ContactPoint",
-                "contactType": "customer support",
-                "telephone": "[+1 (802) 347-3690]",
-                "email": "info@nowlevelup.com"
-            },
-            "sameAs": [
-                "https://www.facebook.com/Now Level Up",
-                "https://www.linkedin.com/company/leo9-design/",
-                "https://www.instagram.com/leo9.design/",
-            ]
-            }
-        </script>
-    <script async crossorigin referrerpolicy="no-referrer" src="https://cmp.osano.com/169xomU4A9IGa1qFV/1eff298a-6bbc-4863-882f-1a52351771eb/osano.js"></script>
-    <script async crossorigin referrerpolicy="no-referrer">
-            window.dataLayer = window.dataLayer || [];
-            function gtag() {
-                dataLayer.push(arguments);
-            }
-            gtag("consent", "default", {
-                ad_storage: "granted",
-                analytics_storage: "granted",
-                ad_user_data: "granted",
-                ad_personalization: "granted",
-                personalization_storage: "denied",
-                functionality_storage: "granted",
-                security_storage: "granted",
-                wait_for_update: 500,
-            });
-            gtag("set", "ads_data_redaction", true);
-        </script>
-    <script async crossorigin referrerpolicy="no-referrer" src="https://www.googletagmanager.com/gtag/js?id=G-5VHQZHYY16"></script>
-    <script async crossorigin referrerpolicy="no-referrer">
-            setTimeout(() => {
-                (function (w, d, s, l, i) {
-                    w[l] = w[l] || [];
-                    w[l].push({
-                        "gtm.start": new Date().getTime(),
-                        event: "gtm.js",
-                    });
-                    var f = d.getElementsByTagName(s)[0],
-                        j = d.createElement(s),
-                        dl = l != "dataLayer" ? "&l=" + l : "";
-                    j.async = true;
-                    j.src = "https://www.googletagmanager.com/gtm.js?id=" + i + dl;
-                    f.parentNode.insertBefore(j, f);
-                })(window, document, "script", "dataLayer", "GTM-5ZR8XNR");
-
-                window.dataLayer = window.dataLayer || [];
-                function gtag() {
-                    dataLayer.push(arguments);
-                }
-                gtag("js", new Date());
-
-                gtag("config", "G-5VHQZHYY16");
-            }, 500);
-        </script>
-</body>
+              <!-- End Standardized Scripts -->
+            </body>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer class="ftr" role="contentinfo">
+      <div class="ftr__g">
+        <div class="ftr__brand">
+          <a class="logo" href="/"
+            ><img
+              src="/assets/img/nlu-mark-96.webp"
+              width="40"
+              height="40"
+              alt=""
+            /><span style="display: inline">Now Level Up</span></a
+          >
+          <p>Build. Launch. Grow. Level Up.</p>
+          <div class="soc">
+            <a
+              href="https://www.facebook.com/leo9studio"
+              target="_blank"
+              rel="noopener"
+              aria-label="Facebook"
+              ><img
+                src="/img/soc1.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy" /></a
+            ><a
+              href="https://www.linkedin.com/company/leo9-design/"
+              target="_blank"
+              rel="noopener"
+              aria-label="LinkedIn"
+              ><img
+                src="/img/soc2.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy" /></a
+            ><a
+              href="https://www.instagram.com/leo9.design/"
+              target="_blank"
+              rel="noopener"
+              aria-label="Instagram"
+              ><img
+                src="/img/soc3.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy" /></a
+            ><a
+              href="https://www.dribbble.com/Leo9"
+              target="_blank"
+              rel="noopener"
+              aria-label="Dribbble"
+              ><img
+                src="/img/soc4.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy" /></a
+            ><a
+              href="https://x.com/leo9_design"
+              target="_blank"
+              rel="noopener"
+              aria-label="X"
+              ><img
+                src="/img/soc5.svg"
+                alt=""
+                width="18"
+                height="18"
+                loading="lazy"
+            /></a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <ul>
+            <li><a href="/design/">Design</a></li>
+            <li><a href="/marketing/">Neuromarketing</a></li>
+            <li>
+              <a href="/marketing/digital-marketing/">Digital Marketing</a>
+            </li>
+            <li><a href="/ecommerce/">E-commerce</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>About</h4>
+          <ul>
+            <li><a href="/about-us.html">About Us</a></li>
+            <li><a href="/clients.html">Clients</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="/our-work/">Work</a></li>
+            <li><a href="/contact-us.html">Reach Us</a></li>
+            <li><a href="/sitemap/">Site Map</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <address>
+            A-201, Legend Residency, Somajiguda,<br />Hyderabad, Telangana
+            500082.<br /><a href="mailto:nowlevelup00@gmail.com"
+              >nowlevelup00@gmail.com</a
+            ><br /><a href="tel:+919701602493">IND: +91 97016 02493</a>
+          </address>
+        </div>
+      </div>
+      <div class="ftr__big" aria-hidden="true">Now Level Up</div>
+      <div class="ftr__legal">
+        <span>© Now Level Up. All rights reserved 2026</span>
+        <ul>
+          <li><a href="/privacy-policy/">Privacy Policy</a></li>
+          <li><a href="/terms-of-use/">Terms of Use</a></li>
+          <li><a href="/refund-policy/">Refund Policy</a></li>
+          <li><a href="/copyrights-policy/">Copyrights Policy</a></li>
+        </ul>
+      </div>
+    </footer>
+    <dialog class="qd" aria-label="Request a quote">
+      <div class="qd__shell">
+        <div class="qd__card">
+          <button type="button" class="qd__x" aria-label="Close">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+            >
+              <path d="M5 5l14 14M19 5L5 19" />
+            </svg>
+          </button>
+          <div class="qd__prog" aria-hidden="true">
+            <i></i><i></i><i></i><i></i><i></i>
+          </div>
+          <form novalidate>
+            <section class="qd__step">
+              <h2>What services would you like to opt?</h2>
+              <div class="opts">
+                <label class="opt"
+                  ><input type="checkbox" name="svc" value="UI-UX" /><span
+                    >UI-UX</span
+                  ></label
+                ><label class="opt"
+                  ><input type="checkbox" name="svc" value="Branding" /><span
+                    >Branding</span
+                  ></label
+                ><label class="opt"
+                  ><input type="checkbox" name="svc" value="Development" /><span
+                    >Development</span
+                  ></label
+                ><label class="opt"
+                  ><input type="checkbox" name="svc" value="Marketing" /><span
+                    >Marketing</span
+                  ></label
+                ><label class="opt"
+                  ><input
+                    type="checkbox"
+                    name="svc"
+                    value="All Services"
+                  /><span>All Services</span></label
+                >
+              </div>
+              <p
+                class="svc-err"
+                hidden
+                style="color: #ff8d82; margin-top: 12px"
+              >
+                Please select at least one service.
+              </p>
+              <div class="qd__nav">
+                <span></span
+                ><button type="button" class="btn" data-next="svc">
+                  <span>Continue</span
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="square"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </section>
+            <section class="qd__step">
+              <h2>How do you want to work?</h2>
+              <div class="opts">
+                <label class="opt"
+                  ><input type="radio" name="work" value="Project" /><span
+                    >Project</span
+                  ></label
+                ><label class="opt"
+                  ><input type="radio" name="work" value="Retainer" /><span
+                    >Retainer</span
+                  ></label
+                ><label class="opt"
+                  ><input type="radio" name="work" value="Hourly" /><span
+                    >Hourly</span
+                  ></label
+                >
+              </div>
+            </section>
+            <section class="qd__step">
+              <h2>Project description</h2>
+              <div class="fld">
+                <label for="qDesc" class="sr-only">Project description</label
+                ><textarea
+                  id="qDesc"
+                  rows="5"
+                  placeholder="Tell us a little about what you’re building"
+                ></textarea>
+              </div>
+              <div class="qd__nav">
+                <span></span
+                ><button type="button" class="btn" data-next="desc">
+                  <span>Continue</span
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="square"
+                    aria-hidden="true"
+                  >
+                    <path d="M4 12h16M14 6l6 6-6 6" />
+                  </svg>
+                </button>
+              </div>
+            </section>
+            <section class="qd__step">
+              <h2>What is your budget? (in INR)</h2>
+              <div class="opts">
+                <label class="opt"
+                  ><input
+                    type="radio"
+                    name="budget"
+                    value="₹27,000 - ₹35,000"
+                  /><span>₹27,000 - ₹35,000</span></label
+                ><label class="opt"
+                  ><input
+                    type="radio"
+                    name="budget"
+                    value="₹36,000 - ₹50,000"
+                  /><span>₹36,000 - ₹50,000</span></label
+                ><label class="opt"
+                  ><input
+                    type="radio"
+                    name="budget"
+                    value="Above ₹55,000"
+                  /><span>Above ₹55,000</span></label
+                >
+              </div>
+            </section>
+            <section class="qd__step">
+              <h2>Hi! Tell us who you are</h2>
+              <div class="fld2">
+                <div class="fld" data-req>
+                  <label for="qName">Hi! I am</label
+                  ><input
+                    id="qName"
+                    type="text"
+                    autocomplete="name"
+                    placeholder="eg. Andy"
+                  /><span class="err">Please fill out this field</span>
+                </div>
+                <div class="fld" data-req>
+                  <label for="qEmail">Reach me at</label
+                  ><input
+                    id="qEmail"
+                    type="email"
+                    autocomplete="email"
+                    placeholder="eg. hello@gmail.com"
+                  /><span class="err">Please fill a valid email id</span>
+                </div>
+              </div>
+              <div class="fld2">
+                <div class="fld" data-req>
+                  <label for="qCountry">Country Name</label
+                  ><input
+                    id="qCountry"
+                    type="text"
+                    list="qCountries"
+                    autocomplete="country-name"
+                    placeholder="eg. India"
+                  /><datalist id="qCountries"></datalist
+                  ><span class="err">Please fill a valid country name</span>
+                </div>
+                <div class="fld">
+                  <label for="qMobile"
+                    >Mobile No.
+                    <span class="cc" style="color: #fff">+91</span></label
+                  ><input
+                    id="qMobile"
+                    type="tel"
+                    inputmode="tel"
+                    autocomplete="tel-national"
+                    placeholder="98765 43210"
+                  />
+                </div>
+              </div>
+              <div class="qd__nav">
+                <span></span
+                ><button type="submit" class="btn">
+                  <span>Send</span
+                  ><svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="square"
+                    aria-hidden="true"
+                  >
+                    <path d="M7 17 17 7M8 7h9v9" />
+                  </svg>
+                </button>
+              </div>
+              <p class="qd__note">
+                Sending opens WhatsApp with your details pre-filled, as on our
+                previous site.
+              </p>
+              <p class="qd__status" role="status" aria-live="polite"></p>
+            </section>
+            <div class="qd__nav" style="margin-top: 8px">
+              <button
+                type="button"
+                class="link-u"
+                data-back
+                style="visibility: hidden"
+              >
+                ← Back
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </dialog>
+    <script type="module" src="/assets/js/main.js"></script>
+  </body>
 </html>
-

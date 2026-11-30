@@ -50,4 +50,4 @@ Disallow: /design/content.html
 Disallow: /terms-of-use/content.html
 
 # Sitemap
-Sitemap: https://leo9studio.com/sitemap.xml
+Sitemap: https://nowlevelup.in/sitemap.xml

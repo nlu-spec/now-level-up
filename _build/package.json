@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "gsap": "^3.12.5",
+    "lenis": "^1.1.13",
+    "split-type": "^0.3.4",
+    "three": "^0.160.0"
+  }
+}
